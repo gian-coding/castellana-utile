@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "name": "Castellana Utile",
+  "checkedAt": "2026-12-01",
+  "sources": [
+    {
+      "id": "comune",
+      "name": "Comune di Castellana Grotte",
+      "url": "https://www.comune.castellanagrotte.ba.it/it",
+      "checkedAt": "2026-12-01",
+      "description": "Collegamenti e contatti controllati sul portale comunale."
+    },
+    {
+      "id": "turismo",
+      "name": "Portale turismo",
+      "url": "https://www.visitcastellanagrotte.com/",
+      "checkedAt": "2026-12-01",
+      "description": "Portale turistico collegato dal sito del Comune."
+    },
+    {
+      "id": "grotte",
+      "name": "Grotte di Castellana",
+      "url": "https://www.grottedicastellana.it/",
+      "checkedAt": "2026-12-01",
+      "description": "Sito delle Grotte collegato dal portale comunale. Orari e tariffe si consultano alla fonte."
+    },
+    {
+      "id": "allerta",
+      "name": "Dipartimento della Protezione Civile",
+      "url": "https://mappe.protezionecivile.gov.it/it/mappe-rischi/bollettino-di-criticita/",
+      "checkedAt": "2026-12-02",
+      "description": "Bollettino nazionale di criticità/allerta, da consultare per le zone della Puglia. Il precedente portale InfoAlert comunale mostrava una pagina di prova del server con HTTP 403 al controllo del 2 dicembre 2026."
+    },
+    {
+      "id": "federfarma",
+      "name": "Federfarma Bari",
+      "url": "https://www.bari.federfarma.it/Home/Servizi-al-cittadino/Cerca-una-farmacia.aspx",
+      "checkedAt": "2026-12-01",
+      "description": "Contatti del registro; turni salvati da fonte secondaria."
+    },
+    {
+      "id": "multiservizi",
+      "name": "Multiservizi Castellana Grotte",
+      "url": "https://www.multiservizispa.com/utenze-domestiche/",
+      "checkedAt": "2026-12-01",
+      "description": "Guide per utenze domestiche e non domestiche, mappe e avvisi del gestore."
+    },
+    {
+      "id": "vivicastellana",
+      "name": "ViviCastellanaGrotte",
+      "url": "https://www.vivicastellanagrotte.it/",
+      "checkedAt": "2026-12-02",
+      "description": "Testata locale e associazione di promozione sociale. Sito e pagina Facebook controllati."
+    },
+    {
+      "id": "nino-rota",
+      "name": "Associazione Musicale Culturale Nino Rota",
+      "url": "https://www.facebook.com/AssociazioneMusicaleNinoRota/",
+      "checkedAt": "2026-12-02",
+      "description": "Pagina Facebook con denominazione, finalità e sede a Castellana Grotte."
+    },
+    {
+      "id": "circolo-pivot",
+      "name": "Circolo Pivot Castellana Grotte",
+      "url": "https://www.facebook.com/circolopivot.castellanagrotte/",
+      "checkedAt": "2026-12-02",
+      "description": "Pagina Facebook con sede in Arco Tommaso Pinto 32 e iniziative culturali."
+    },
+    {
+      "id": "paginegialle-farmacie",
+      "name": "PagineGialle · orari farmacie",
+      "url": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/02-12-2026/DAYTIME",
+      "checkedAt": "2026-12-02",
+      "description": "Ricerche per sette date distinte, solo le schede note di Castellana Grotte. Gli orari possono comprendere servizio di turno."
+    }
+  ],
+  "services": [
+    {
+      "id": "raccolta",
+      "title": "Calendari della raccolta",
+      "category": "Ambiente",
+      "icon": "recycle",
+      "description": "Centro, centro storico, agro e aziende: dieci calendari con giorni di esposizione, ritiro e mappe ufficiali delle zone.",
+      "sourceId": "multiservizi",
+      "url": "https://www.multiservizispa.com/utenze-domestiche/",
+      "action": "Consulta in Castellana Utile",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "rifiuti",
+        "differenziata",
+        "raccolta"
+      ]
+    },
+    {
+      "id": "farmacie",
+      "title": "Farmacie, orari e reperibilità",
+      "category": "Salute",
+      "icon": "pill",
+      "description": "Le sei farmacie di Castellana: recapiti, orari salvati dal 1 all’11 dicembre 2026 e collegamenti ai turni aggiornati.",
+      "sourceId": "federfarma",
+      "url": "https://www.bari.federfarma.it/Home/Servizi-al-cittadino/Cerca-una-farmacia.aspx",
+      "action": "Consulta in Castellana Utile",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "farmacia",
+        "turni",
+        "farmacie"
+      ]
+    },
+    {
+      "id": "servizi-comunali",
+      "title": "Servizi del Comune",
+      "category": "Comune",
+      "icon": "building",
+      "description": "Trova uffici, documenti e procedure sul portale ufficiale di Castellana Grotte.",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/menu/servizi",
+      "action": "Trova il servizio",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "anagrafe",
+        "carta identità",
+        "residenza",
+        "documenti",
+        "certificato",
+        "tari",
+        "imu",
+        "tributi"
+      ]
+    },
+    {
+      "id": "sportello-digitale",
+      "title": "Sportello digitale",
+      "category": "Comune",
+      "icon": "laptop",
+      "description": "Accedi allo sportello telematico per le pratiche e le richieste disponibili online.",
+      "url": "https://sportelloamico.comune.castellanagrotte.ba.it/",
+      "action": "Apri lo sportello",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "spid",
+        "cie",
+        "pratiche",
+        "moduli",
+        "istanze"
+      ]
+    },
+    {
+      "id": "appuntamenti",
+      "title": "Appuntamenti in Comune",
+      "category": "Comune",
+      "icon": "calendar",
+      "description": "Consulta le disponibilità e le modalità di prenotazione degli uffici comunali.",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/book",
+      "action": "Vai alle prenotazioni",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "prenotare",
+        "uffici",
+        "anagrafe",
+        "appuntamento"
+      ]
+    },
+    {
+      "id": "segnalazioni",
+      "title": "Segnala un disservizio",
+      "category": "Ambiente",
+      "icon": "message",
+      "description": "Invia una segnalazione attraverso il servizio ufficiale del Comune. La richiesta viene gestita sul portale comunale.",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/new-issue",
+      "action": "Apri una segnalazione",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "buche",
+        "strada",
+        "lampione",
+        "illuminazione",
+        "rifiuti",
+        "ingombranti",
+        "materasso",
+        "abbandono",
+        "guasto"
+      ]
+    },
+    {
+      "id": "allerta-meteo",
+      "title": "Allerte meteo e Protezione Civile",
+      "category": "Sicurezza",
+      "icon": "shield",
+      "description": "Consulta il bollettino ufficiale del Dipartimento della Protezione Civile per le zone della Puglia. Controlla la data di validità; per le comunicazioni locali consulta anche gli avvisi del Comune.",
+      "url": "https://mappe.protezionecivile.gov.it/it/mappe-rischi/bollettino-di-criticita/",
+      "action": "Bollettino ufficiale",
+      "sourceId": "allerta",
+      "checkedAt": "2026-12-02",
+      "tags": [
+        "maltempo",
+        "pioggia",
+        "vento",
+        "emergenza",
+        "meteo",
+        "alluvione",
+        "allerta",
+        "allerte",
+        "protezione civile",
+        "bollettino",
+        "infoalert"
+      ]
+    },
+    {
+      "id": "salute",
+      "title": "Salute e assistenza",
+      "category": "Salute",
+      "icon": "heart",
+      "description": "Trova i servizi di salute, benessere e assistenza elencati dal Comune. Per farmacie e reperibilità consulta la sezione dedicata.",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/page/137607?fromService=1",
+      "action": "Consulta i servizi",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "farmacia",
+        "farmacie",
+        "turno",
+        "guardia medica",
+        "medico",
+        "assistenza",
+        "disabilità"
+      ]
+    },
+    {
+      "id": "mobilita",
+      "title": "Mobilità e trasporti",
+      "category": "Mobilità",
+      "icon": "bus",
+      "description": "Consulta i servizi comunali dedicati a mobilità e trasporti. Orari e disponibilità non sono mostrati in tempo reale.",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/page/137602?fromService=1",
+      "action": "Scopri come muoverti",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "treni",
+        "treno",
+        "autobus",
+        "bus",
+        "parcheggio",
+        "parcheggi",
+        "fermata",
+        "trasporto"
+      ]
+    },
+    {
+      "id": "telefono-comune",
+      "title": "Parla con il Comune",
+      "category": "Comune",
+      "icon": "phone",
+      "description": "Centralino comunale: 080 490 0206. Verifica sul sito gli orari dell’ufficio che cerchi.",
+      "url": "tel:0804900206",
+      "action": "Chiama il centralino",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "telefono",
+        "numero",
+        "contatti",
+        "municipio"
+      ]
+    },
+    {
+      "id": "turismo",
+      "title": "Vivi Castellana Grotte",
+      "category": "Tempo libero",
+      "icon": "compass",
+      "description": "Il portale turistico indicato dal Comune: territorio, luoghi e idee per la tua visita.",
+      "url": "https://www.visitcastellanagrotte.com/",
+      "action": "Esplora il territorio",
+      "sourceId": "turismo",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "visita",
+        "bambini",
+        "weekend",
+        "famiglie",
+        "centro storico",
+        "itinerario",
+        "turismo"
+      ]
+    },
+    {
+      "id": "eventi-comune",
+      "title": "Calendario del Comune",
+      "category": "Tempo libero",
+      "icon": "calendar",
+      "description": "Consulta gli appuntamenti pubblicati nel calendario ufficiale. Un calendario vuoto non esclude altre iniziative in paese.",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/events",
+      "action": "Apri il calendario",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "eventi",
+        "concerto",
+        "musica",
+        "oggi",
+        "stasera",
+        "domani",
+        "festa",
+        "gratuito"
+      ]
+    },
+    {
+      "id": "emergenze",
+      "title": "Emergenze · 112",
+      "category": "Sicurezza",
+      "icon": "phone",
+      "description": "Numero europeo di emergenza. Per informazioni ordinarie usa i contatti del servizio interessato.",
+      "url": "tel:112",
+      "action": "Chiama il 112",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "soccorso",
+        "incidente",
+        "pericolo",
+        "emergenza"
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Domande frequenti",
+      "category": "Comune",
+      "icon": "info",
+      "description": "Le risposte del Comune alle domande più frequenti sui servizi e le procedure.",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/faq",
+      "action": "Leggi le risposte",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-01",
+      "tags": [
+        "come fare",
+        "aiuto",
+        "informazioni",
+        "domande"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "grotte-castellana",
+      "title": "Un mondo sotto i nostri piedi",
+      "category": "Natura",
+      "subtitle": "LE GROTTE DI CASTELLANA",
+      "description": "Scopri le Grotte di Castellana. Percorsi, condizioni di visita, orari e biglietti sono disponibili sul sito ufficiale.",
+      "url": "https://www.grottedicastellana.it/",
+      "sourceId": "grotte",
+      "checkedAt": "2026-12-01",
+      "art": "grotte",
+      "tags": [
+        "grotte",
+        "visita",
+        "natura",
+        "turismo",
+        "biglietti",
+        "bambini",
+        "famiglia"
+      ]
+    },
+    {
+      "id": "centro-storico",
+      "title": "Il bello, dietro ogni angolo",
+      "category": "Territorio",
+      "subtitle": "A PASSO LENTO, IN PAESE",
+      "description": "Lasciati guidare tra i luoghi e gli itinerari di Castellana dal portale turistico indicato dal Comune.",
+      "url": "https://www.visitcastellanagrotte.com/",
+      "sourceId": "turismo",
+      "checkedAt": "2026-12-01",
+      "art": "centro",
+      "tags": [
+        "centro storico",
+        "passeggiata",
+        "cultura",
+        "itinerari",
+        "chiese",
+        "visitare"
+      ]
+    }
+  ],
+  "events": [],
+  "businesses": [],
+  "news": [
+    {
+      "id": "rss-bcb09f9e739db706ac",
+      "title": "Piazze d'Inverno 2026/2027, il programma delle iniziative natalizie",
+      "description": "Al via il programma del calendario di appuntamenti Piazze d'Inverno 2026/2027, organizzato e promosso da Comune di Castellana Grotte e Grotte di Caste...",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/news/piazze-d-inverno-2026-2027-il-programma-delle-iniziative-natalizie",
+      "date": "2026-12-03",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-09",
+      "category": "Dal Comune",
+      "tags": []
+    },
+    {
+      "id": "rss-ddfd55d6e3cf15aea8",
+      "title": "Eventi calamitosi (Siccità 2022) – Approvazione elenco provvisorio aziende ammesse ai benefici",
+      "description": "",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/news/eventi-calamitosi-siccita-2022-elenco-provvisorio-aziende-ammesse-ai-benefici",
+      "date": "2026-12-01",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-09",
+      "category": "Dal Comune",
+      "tags": []
+    },
+    {
+      "id": "rss-de327429a8f7a5eef7",
+      "title": "Convocazione Consiglio Comunale 28 - 30 novembre 2026",
+      "description": "Convocata dal presidente del Consiglio Comunale Maurizio Tommaso Pace una nuova seduta della massima assise comunale di Castellana Grotte in prima co...",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/news/convocazione-consiglio-comunale-28-30-novembre-2026",
+      "date": "2026-11-20",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-09",
+      "category": "Dal Comune",
+      "tags": []
+    },
+    {
+      "id": "rss-f118673a349a8a51e6",
+      "title": "Piano per gli Insediamenti Produttivi (P.I.P.) in Castellana Grotte (BA) - ZONA A. Incontro pubblico",
+      "description": "",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/news/piano-per-gli-insediamenti-produttivi-p-i-p-in-castellana-grotte-ba-zona-a-incontro-pubblico",
+      "date": "2026-11-20",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-09",
+      "category": "Dal Comune",
+      "tags": []
+    },
+    {
+      "id": "rss-913f0dfd1a9a66836b",
+      "title": "Bando di concorso per l'assegnazione in locazione semplice degli alloggi di Edilizia Residenziale Pubblica: sorteggio pubblico per parità di punteggio",
+      "description": "In merito al bando di concorso per l'assegnazione in locazione semplice degli Alloggi E.R.P. - Edilizia Residenziale Pubblica - di risulta ovvero che ...",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/news/bando-di-concorso-per-l-assegnazione-in-locazione-semplice-degli-alloggi-di-edilizia-residenziale-pubblica-sorteggio-pubblico-per-parita-di-punteggio",
+      "date": "2026-11-18",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-09",
+      "category": "Dal Comune",
+      "tags": []
+    }
+  ],
+  "updates": {
+    "news": {
+      "status": "ok",
+      "lastSuccess": "2026-12-09",
+      "message": "5 avvisi recuperati dal feed ufficiale.",
+      "lastAttempt": "2026-12-08T23:42:04+00:00",
+      "feedUrl": "https://www.comune.castellanagrotte.ba.it/it/news/feed"
+    },
+    "events": {
+      "status": "empty",
+      "lastSuccess": "2026-12-09",
+      "message": "0 collegamenti evento da verificare. Le date evento non sono dedotte da quelle di pubblicazione.",
+      "lastAttempt": "2026-12-08T23:42:04+00:00",
+      "feedUrl": "https://www.comune.castellanagrotte.ba.it/it/eventi/feed"
+    },
+    "pharmacies": {
+      "status": "unavailable",
+      "lastSuccess": null,
+      "message": "Turni locali non ancora integrati. Consulta una fonte ufficiale e verifica telefonicamente."
+    }
+  },
+  "eventSources": [
+    {
+      "id": "vivi-eventi",
+      "title": "ViviCastellanaGrotte",
+      "category": "Giornale locale",
+      "icon": "news",
+      "description": "Notizie e segnalazioni di incontri, spettacoli, mostre e iniziative cittadine. Un punto di partenza per sapere cosa si muove in paese.",
+      "url": "https://www.vivicastellanagrotte.it/index.php/cultura/eventi",
+      "action": "Eventi sul sito",
+      "facebookUrl": "https://www.facebook.com/vivicastellanagrotte/",
+      "sourceId": "vivicastellana",
+      "checkedAt": "2026-12-02",
+      "tags": [
+        "vivicastellana",
+        "vivi castellana",
+        "agenda",
+        "eventi",
+        "associazione"
+      ]
+    },
+    {
+      "id": "nino-rota-eventi",
+      "title": "Associazione “Nino Rota”",
+      "category": "Musica",
+      "icon": "users",
+      "description": "L’Associazione Musicale Culturale “Nino Rota” promuove la musica in tutte le sue forme. Sulla pagina trovi concerti, rassegne e iniziative.",
+      "url": "https://www.facebook.com/AssociazioneMusicaleNinoRota/",
+      "action": "Pagina Facebook",
+      "sourceId": "nino-rota",
+      "checkedAt": "2026-12-02",
+      "tags": [
+        "musica",
+        "concerti",
+        "jazz",
+        "associazione",
+        "nino rota"
+      ]
+    },
+    {
+      "id": "pivot-eventi",
+      "title": "Circolo Pivot",
+      "category": "Cultura e libri",
+      "icon": "users",
+      "description": "Incontri con gli autori, presentazioni, musica e il premio letterario Città di Castellana Grotte. Il circolo ha sede a Palazzo Picella, in Arco Tommaso Pinto.",
+      "url": "https://www.facebook.com/circolopivot.castellanagrotte/",
+      "action": "Pagina Facebook",
+      "sourceId": "circolo-pivot",
+      "checkedAt": "2026-12-02",
+      "tags": [
+        "libri",
+        "letteratura",
+        "premio",
+        "incontri",
+        "cultura",
+        "associazione"
+      ]
+    }
+  ]
+}

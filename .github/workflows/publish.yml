@@ -1,0 +1,80 @@
+name: Aggiorna e pubblica Castellana Utile
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # UTC: in Italia +1 ora in inverno, +2 in estate. Nessuna garanzia real-time.
+    - cron: '23 6,12,18 * * *'
+
+concurrency:
+  group: castellana-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verifica codice e contratto
+        run: |
+          node --test tests/*.test.mjs
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          python3 scripts/validate_data.py
+      - name: Aggiorna le fonti pubbliche
+        id: update
+        continue-on-error: true
+        run: python3 scripts/update_data.py
+      - name: Aggiorna sette giorni di orari farmacie
+        id: pharmacies
+        continue-on-error: true
+        run: python3 scripts/update_pharmacies.py
+      - name: Segnala orari farmacie non aggiornati
+        if: steps.pharmacies.outcome == 'failure'
+        run: echo '::warning::PagineGialle non aggiornabile. Conservati gli ultimi sette giorni verificati con la data originale.'
+      - name: Segnala fonti non aggiornate
+        if: steps.update.outcome == 'failure'
+        run: echo '::warning::Una o più fonti non sono aggiornabili. Conservati gli ultimi dati validi; consulta data/site.json per lo stato.'
+      - name: Valida il risultato
+        run: python3 scripts/validate_data.py
+      - name: Conserva gli aggiornamenti
+        run: |
+          if ! git diff --quiet -- data/site.json data/services.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- data/site.json data/services.json
+            git commit -m 'Aggiorna fonti pubbliche di Castellana'
+            git push
+          fi
+      - name: Prepara solo i file pubblici
+        run: python3 scripts/build_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Pubblica su GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

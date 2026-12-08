@@ -1,0 +1,1553 @@
+{
+  "researchSchemaVersion": 1,
+  "checkedAt": "2026-12-01",
+  "status": "research-not-certified-operational-calendar",
+  "pharmacies": {
+    "primaryDirectory": "https://www.bari.federfarma.it/Home/Servizi-al-cittadino/Cerca-una-farmacia.aspx",
+    "primaryDirectoryQuery": "70013",
+    "turnSourceType": "private-secondary-source",
+    "sourceWindowStart": "2026-12-01",
+    "sourceWindowEnd": "2026-12-11",
+    "note": "La colonna Turno + Apertura è una combinazione e non è equivalente a una fascia esclusiva di turno. Asterisco: farmacista reperibile a chiamata; contatto urgente in bacheca. Il 7 dicembre non dedurre l’orario esatto del cambio turno dalla sovrapposizione.",
+    "records": [
+      {
+        "id": "madonna-della-vetrana",
+        "displayName": "Madonna della Vetrana",
+        "federfarmaName": "MADONNA DELLA VETRANA SRL",
+        "addressAsPublishedByFederfarma": "Via Carlo Poerio, 38",
+        "federfarmaPhone": "0804968243",
+        "differentPhoneOnSecondarySource": null,
+        "secondarySourceUrl": "https://www.farmaciediturno.org/orariofarmacia.asp?idf=12812",
+        "checkedAt": "2026-12-01",
+        "observations": [
+          {
+            "date": "2026-12-01",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-02",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-03",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-04",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-05",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-06",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:00",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-07",
+            "openingAsPublished": "08:00–13:30",
+            "turnPlusOpeningAsPublished": "00:00–13:30*"
+          },
+          {
+            "date": "2026-12-08",
+            "openingAsPublished": "Chiusa",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-09",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-10",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-11",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          }
+        ]
+      },
+      {
+        "id": "miccolis",
+        "displayName": "Miccolis",
+        "federfarmaName": "MICCOLIS GIUSEPPE PAOLO",
+        "addressAsPublishedByFederfarma": "Via Dalmazia, 2, angolo Corso Italia",
+        "federfarmaPhone": "0804965079",
+        "differentPhoneOnSecondarySource": null,
+        "secondarySourceUrl": "https://www.farmaciediturno.org/orariofarmacia.asp?idf=12810",
+        "checkedAt": "2026-12-01",
+        "observations": [
+          {
+            "date": "2026-12-01",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-02",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-03",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-04",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-05",
+            "openingAsPublished": "08:30–13:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-06",
+            "openingAsPublished": "Chiusa",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-07",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": "08:30–24:00*"
+          },
+          {
+            "date": "2026-12-08",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-09",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-10",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          },
+          {
+            "date": "2026-12-11",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": "00:00–24:00*"
+          }
+        ]
+      },
+      {
+        "id": "lilla",
+        "displayName": "Lilla / De Ruvo",
+        "federfarmaName": "LILLA DI FRANCESCO & GIUSEPPE DE RUVO SNC",
+        "addressAsPublishedByFederfarma": "Piazza Giuseppe Garibaldi, 53",
+        "federfarmaPhone": "0804965197",
+        "differentPhoneOnSecondarySource": null,
+        "secondarySourceUrl": "https://www.farmaciediturno.org/orariofarmacia.asp?idf=12811",
+        "checkedAt": "2026-12-01",
+        "observations": [
+          {
+            "date": "2026-12-01",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-02",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-03",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-04",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-05",
+            "openingAsPublished": "08:30–13:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-06",
+            "openingAsPublished": "Chiusa",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-07",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-08",
+            "openingAsPublished": "Chiusa",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-09",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-10",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-11",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          }
+        ]
+      },
+      {
+        "id": "via-matteotti",
+        "displayName": "Di Via Matteotti",
+        "federfarmaName": "FARMACIA DI VIA MATTEOTTI SNC DELLE DOTT.SSE MARISA E VALENTINA MUNEROTTO",
+        "addressAsPublishedByFederfarma": "Via Matteotti, 24",
+        "federfarmaPhone": "0804965826",
+        "differentPhoneOnSecondarySource": null,
+        "secondarySourceUrl": "https://www.farmaciediturno.org/orariofarmacia.asp?idf=17988",
+        "checkedAt": "2026-12-01",
+        "observations": [
+          {
+            "date": "2026-12-01",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-02",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-03",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-04",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-05",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-06",
+            "openingAsPublished": "Chiusa",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-07",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-08",
+            "openingAsPublished": "Chiusa",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-09",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-10",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-11",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          }
+        ]
+      },
+      {
+        "id": "della-villa",
+        "displayName": "Della Villa / Lerario e Pastore",
+        "federfarmaName": "Farmacia Lerario e Pastore Srl",
+        "addressAsPublishedByFederfarma": "Via Pietro Simone, 7",
+        "federfarmaPhone": "3483110170",
+        "differentPhoneOnSecondarySource": "0804964210",
+        "secondarySourceUrl": "https://www.farmaciediturno.org/orariofarmacia.asp?idf=19171",
+        "checkedAt": "2026-12-01",
+        "observations": [
+          {
+            "date": "2026-12-01",
+            "openingAsPublished": "08:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-02",
+            "openingAsPublished": "08:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-03",
+            "openingAsPublished": "08:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-04",
+            "openingAsPublished": "08:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-05",
+            "openingAsPublished": "08:00–13:30 e 16:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-06",
+            "openingAsPublished": "08:00–13:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-07",
+            "openingAsPublished": "08:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-08",
+            "openingAsPublished": "08:00–13:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-09",
+            "openingAsPublished": "08:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-10",
+            "openingAsPublished": "08:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-11",
+            "openingAsPublished": "08:00–21:00",
+            "turnPlusOpeningAsPublished": ""
+          }
+        ]
+      },
+      {
+        "id": "pugliese",
+        "displayName": "Pugliese",
+        "federfarmaName": "PUGLIESE SNC DEL DOTT. MASSIMO VERDONI",
+        "addressAsPublishedByFederfarma": "Via Conversano, 110",
+        "federfarmaPhone": "0804966807",
+        "differentPhoneOnSecondarySource": null,
+        "secondarySourceUrl": "https://www.farmaciediturno.org/orariofarmacia.asp?idf=17290",
+        "checkedAt": "2026-12-01",
+        "observations": [
+          {
+            "date": "2026-12-01",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-02",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-03",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-04",
+            "openingAsPublished": "08:30–13:30 e 16:30–21:00",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-05",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-06",
+            "openingAsPublished": "Chiusa",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-07",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-08",
+            "openingAsPublished": "Chiusa",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-09",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-10",
+            "openingAsPublished": "08:30–13:00 e 16:30–20:30",
+            "turnPlusOpeningAsPublished": ""
+          },
+          {
+            "date": "2026-12-11",
+            "openingAsPublished": "08:30–13:30 e 16:30–21:00",
+            "turnPlusOpeningAsPublished": ""
+          }
+        ]
+      }
+    ],
+    "pagineGialle": {
+      "name": "PagineGialle",
+      "sourceType": "private-secondary-source",
+      "checkedAt": "2026-12-09",
+      "windowStart": "2026-12-09",
+      "windowEnd": "2026-12-15",
+      "days": [
+        {
+          "date": "2026-12-09",
+          "sourceUrl": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/09-12-2026/DAYTIME",
+          "entries": [
+            {
+              "pharmacyId": "pugliese",
+              "nameAsPublished": "Farmacia Pugliese",
+              "addressAsPublished": "Via Conversano, 110",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:00",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/pugliese-rosa_2#azienda-orari"
+            },
+            {
+              "pharmacyId": "della-villa",
+              "nameAsPublished": "Farmacia della Villa",
+              "addressAsPublished": "Via Papa Pio, 59",
+              "hoursAsPublished": "08:30–13:00 e 16:00–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:00 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacia-lerario-e-pastore-s-r-l#azienda-orari"
+            },
+            {
+              "pharmacyId": "via-matteotti",
+              "nameAsPublished": "Farmacia di Via Matteotti",
+              "addressAsPublished": "Via Matteotti Giacomo, 24",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-di-via-matteotti_9465461#azienda-orari"
+            },
+            {
+              "pharmacyId": "lilla",
+              "nameAsPublished": "Farmacia Lilla",
+              "addressAsPublished": "Piazza Garibaldi Giuseppe, 53",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-lilla-maria-elisa#azienda-orari"
+            },
+            {
+              "pharmacyId": "madonna-della-vetrana",
+              "nameAsPublished": "Farmacia Madonna della Vetrana",
+              "addressAsPublished": "Via Poerio Carlo, 36/38",
+              "hoursAsPublished": "08:00–14:00 e 16:00–21:00",
+              "intervalsAsProvided": [
+                "08:00 - 14:00",
+                "16:00 - 21:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-madonna-della-vetrana_21537219#azienda-orari"
+            },
+            {
+              "pharmacyId": "miccolis",
+              "nameAsPublished": "Farmacia Miccolis",
+              "addressAsPublished": "Via Dalmazia, 2",
+              "hoursAsPublished": "00:00–24:00",
+              "intervalsAsProvided": [
+                "00:00 - 23:59"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-dott-giuseppe-miccolis#azienda-orari"
+            }
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "date": "2026-12-10",
+          "sourceUrl": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/10-12-2026/DAYTIME",
+          "entries": [
+            {
+              "pharmacyId": "pugliese",
+              "nameAsPublished": "Farmacia Pugliese",
+              "addressAsPublished": "Via Conversano, 110",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:00",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/pugliese-rosa_2#azienda-orari"
+            },
+            {
+              "pharmacyId": "della-villa",
+              "nameAsPublished": "Farmacia della Villa",
+              "addressAsPublished": "Via Papa Pio, 59",
+              "hoursAsPublished": "08:30–13:00 e 16:00–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:00 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacia-lerario-e-pastore-s-r-l#azienda-orari"
+            },
+            {
+              "pharmacyId": "via-matteotti",
+              "nameAsPublished": "Farmacia di Via Matteotti",
+              "addressAsPublished": "Via Matteotti Giacomo, 24",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-di-via-matteotti_9465461#azienda-orari"
+            },
+            {
+              "pharmacyId": "lilla",
+              "nameAsPublished": "Farmacia Lilla",
+              "addressAsPublished": "Piazza Garibaldi Giuseppe, 53",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-lilla-maria-elisa#azienda-orari"
+            },
+            {
+              "pharmacyId": "madonna-della-vetrana",
+              "nameAsPublished": "Farmacia Madonna della Vetrana",
+              "addressAsPublished": "Via Poerio Carlo, 36/38",
+              "hoursAsPublished": "08:00–14:00 e 16:00–21:00",
+              "intervalsAsProvided": [
+                "08:00 - 14:00",
+                "16:00 - 21:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-madonna-della-vetrana_21537219#azienda-orari"
+            },
+            {
+              "pharmacyId": "miccolis",
+              "nameAsPublished": "Farmacia Miccolis",
+              "addressAsPublished": "Via Dalmazia, 2",
+              "hoursAsPublished": "00:00–24:00",
+              "intervalsAsProvided": [
+                "00:00 - 23:59"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-dott-giuseppe-miccolis#azienda-orari"
+            }
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "date": "2026-12-11",
+          "sourceUrl": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/11-12-2026/DAYTIME",
+          "entries": [
+            {
+              "pharmacyId": "pugliese",
+              "nameAsPublished": "Farmacia Pugliese",
+              "addressAsPublished": "Via Conversano, 110",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:00",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/pugliese-rosa_2#azienda-orari"
+            },
+            {
+              "pharmacyId": "della-villa",
+              "nameAsPublished": "Farmacia della Villa",
+              "addressAsPublished": "Via Papa Pio, 59",
+              "hoursAsPublished": "08:30–13:00 e 16:00–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:00 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacia-lerario-e-pastore-s-r-l#azienda-orari"
+            },
+            {
+              "pharmacyId": "via-matteotti",
+              "nameAsPublished": "Farmacia di Via Matteotti",
+              "addressAsPublished": "Via Matteotti Giacomo, 24",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-di-via-matteotti_9465461#azienda-orari"
+            },
+            {
+              "pharmacyId": "lilla",
+              "nameAsPublished": "Farmacia Lilla",
+              "addressAsPublished": "Piazza Garibaldi Giuseppe, 53",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-lilla-maria-elisa#azienda-orari"
+            },
+            {
+              "pharmacyId": "madonna-della-vetrana",
+              "nameAsPublished": "Farmacia Madonna della Vetrana",
+              "addressAsPublished": "Via Poerio Carlo, 36/38",
+              "hoursAsPublished": "08:00–14:00 e 16:00–21:00",
+              "intervalsAsProvided": [
+                "08:00 - 14:00",
+                "16:00 - 21:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-madonna-della-vetrana_21537219#azienda-orari"
+            },
+            {
+              "pharmacyId": "miccolis",
+              "nameAsPublished": "Farmacia Miccolis",
+              "addressAsPublished": "Via Dalmazia, 2",
+              "hoursAsPublished": "00:00–24:00",
+              "intervalsAsProvided": [
+                "00:00 - 23:59"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-dott-giuseppe-miccolis#azienda-orari"
+            }
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "date": "2026-12-12",
+          "sourceUrl": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/12-12-2026/DAYTIME",
+          "entries": [
+            {
+              "pharmacyId": "pugliese",
+              "nameAsPublished": "Farmacia Pugliese",
+              "addressAsPublished": "Via Conversano, 110",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:00",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/pugliese-rosa_2#azienda-orari"
+            },
+            {
+              "pharmacyId": "della-villa",
+              "nameAsPublished": "Farmacia della Villa",
+              "addressAsPublished": "Via Papa Pio, 59",
+              "hoursAsPublished": "08:30–13:00 e 16:00–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:00 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacia-lerario-e-pastore-s-r-l#azienda-orari"
+            },
+            {
+              "pharmacyId": "via-matteotti",
+              "nameAsPublished": "Farmacia di Via Matteotti",
+              "addressAsPublished": "Via Matteotti Giacomo, 24",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-di-via-matteotti_9465461#azienda-orari"
+            },
+            {
+              "pharmacyId": "lilla",
+              "nameAsPublished": "Farmacia Lilla",
+              "addressAsPublished": "Piazza Garibaldi Giuseppe, 53",
+              "hoursAsPublished": "08:30–13:00",
+              "intervalsAsProvided": [
+                "08:30 - 13:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-lilla-maria-elisa#azienda-orari"
+            },
+            {
+              "pharmacyId": "madonna-della-vetrana",
+              "nameAsPublished": "Farmacia Madonna della Vetrana",
+              "addressAsPublished": "Via Poerio Carlo, 36/38",
+              "hoursAsPublished": "08:00–14:00 e 16:00–21:00",
+              "intervalsAsProvided": [
+                "08:00 - 14:00",
+                "16:00 - 21:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-madonna-della-vetrana_21537219#azienda-orari"
+            },
+            {
+              "pharmacyId": "miccolis",
+              "nameAsPublished": "Farmacia Miccolis",
+              "addressAsPublished": "Via Dalmazia, 2",
+              "hoursAsPublished": "00:00–24:00",
+              "intervalsAsProvided": [
+                "00:00 - 23:59"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-dott-giuseppe-miccolis#azienda-orari"
+            }
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "date": "2026-12-13",
+          "sourceUrl": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/13-12-2026/DAYTIME",
+          "entries": [
+            {
+              "pharmacyId": "madonna-della-vetrana",
+              "nameAsPublished": "Farmacia Madonna della Vetrana",
+              "addressAsPublished": "Via Poerio Carlo, 36/38",
+              "hoursAsPublished": "09:00–13:00",
+              "intervalsAsProvided": [
+                "09:00 - 13:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-madonna-della-vetrana_21537219#azienda-orari"
+            },
+            {
+              "pharmacyId": "miccolis",
+              "nameAsPublished": "Farmacia Miccolis",
+              "addressAsPublished": "Via Dalmazia, 2",
+              "hoursAsPublished": "00:00–24:00",
+              "intervalsAsProvided": [
+                "00:00 - 23:59"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-dott-giuseppe-miccolis#azienda-orari"
+            }
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "date": "2026-12-14",
+          "sourceUrl": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/14-12-2026/DAYTIME",
+          "entries": [
+            {
+              "pharmacyId": "pugliese",
+              "nameAsPublished": "Farmacia Pugliese",
+              "addressAsPublished": "Via Conversano, 110",
+              "hoursAsPublished": "08:30–24:00",
+              "intervalsAsProvided": [
+                "08:30 - 23:59"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/pugliese-rosa_2#azienda-orari"
+            },
+            {
+              "pharmacyId": "della-villa",
+              "nameAsPublished": "Farmacia della Villa",
+              "addressAsPublished": "Via Papa Pio, 59",
+              "hoursAsPublished": "08:30–13:00 e 16:00–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:00 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacia-lerario-e-pastore-s-r-l#azienda-orari"
+            },
+            {
+              "pharmacyId": "via-matteotti",
+              "nameAsPublished": "Farmacia di Via Matteotti",
+              "addressAsPublished": "Via Matteotti Giacomo, 24",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-di-via-matteotti_9465461#azienda-orari"
+            },
+            {
+              "pharmacyId": "lilla",
+              "nameAsPublished": "Farmacia Lilla",
+              "addressAsPublished": "Piazza Garibaldi Giuseppe, 53",
+              "hoursAsPublished": "08:30–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "08:30 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-lilla-maria-elisa#azienda-orari"
+            },
+            {
+              "pharmacyId": "madonna-della-vetrana",
+              "nameAsPublished": "Farmacia Madonna della Vetrana",
+              "addressAsPublished": "Via Poerio Carlo, 36/38",
+              "hoursAsPublished": "08:00–14:00 e 16:00–21:00",
+              "intervalsAsProvided": [
+                "08:00 - 14:00",
+                "16:00 - 21:00"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-madonna-della-vetrana_21537219#azienda-orari"
+            },
+            {
+              "pharmacyId": "miccolis",
+              "nameAsPublished": "Farmacia Miccolis",
+              "addressAsPublished": "Via Dalmazia, 2",
+              "hoursAsPublished": "00:00–13:00 e 16:30–20:30",
+              "intervalsAsProvided": [
+                "00:00 - 13:00",
+                "16:30 - 20:30"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-dott-giuseppe-miccolis#azienda-orari"
+            }
+          ],
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "date": "2026-12-15",
+          "sourceUrl": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/15-12-2026/DAYTIME",
+          "entries": [
+            {
+              "pharmacyId": "miccolis",
+              "nameAsPublished": "Farmacia Miccolis",
+              "addressAsPublished": "Via Dalmazia, 2",
+              "hoursAsPublished": "00:00–24:00",
+              "intervalsAsProvided": [
+                "00:00 - 23:59"
+              ],
+              "listingUrl": "https://www.paginegialle.it/castellana-grotte-ba/farmacie/farmacia-dott-giuseppe-miccolis#azienda-orari"
+            }
+          ],
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "note": "Ricerche giornaliere con filtro Turno diurno; solo le sei schede note di Castellana Grotte. Gli orari possono comprendere servizio di turno. Assenza dai risultati non equivale a chiusura. Nessuna ricorrenza oltre le date consultate."
+    },
+    "pagineGialleUpdate": {
+      "lastAttempt": "2026-12-09",
+      "status": "ok",
+      "lastSuccess": "2026-12-09"
+    }
+  },
+  "waste": {
+    "operator": "Multiservizi S.p.A.",
+    "domesticIndex": "https://www.multiservizispa.com/utenze-domestiche/",
+    "businessIndex": "https://www.multiservizispa.com/utenze-non-domestiche-aziende/",
+    "operatorPhone": "0804963454",
+    "calendars": [
+      {
+        "id": "domestiche-centro",
+        "label": "Centro abitato",
+        "userType": "domestic",
+        "sourcePage": "https://www.multiservizispa.com/utenze-domestiche-centro/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2023/09/PIEGHEVOLE-UD_CENTRO.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/09/Allegato_A_Zona_Sud_Ferrovia_e_Centro_Storico.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "exposure",
+        "exposure": {
+          "start": "21:00",
+          "end": "24:00",
+          "startDayOffsetFromSourceDay": 0,
+          "endDayOffsetFromSourceDay": 0
+        },
+        "rules": [
+          {
+            "material": "organico",
+            "sourceWeekdays": [
+              7,
+              2,
+              5
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "carta_e_cartone",
+            "sourceWeekdays": [
+              1
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              3
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              4
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              7
+            ],
+            "frequency": "weekly",
+            "requiresLaterNoticeReview": true
+          }
+        ],
+        "organic": {
+          "mode": "collection_in_rules"
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "Guida in percorso di pubblicazione 2023; vetro da confrontare con avvisi del 2025, ambito territoriale e adesione dell’utenza.",
+          "Il giorno nel PDF è quello di esposizione, non di ritiro: il ritiro ordinario è il giorno successivo."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "domestiche-centro-storico",
+        "label": "Centro storico",
+        "userType": "domestic",
+        "sourcePage": "https://www.multiservizispa.com/utenze-domestiche-centro-storico/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2023/09/PIEGHEVOLE-UD_CENTRO-STORICO.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/09/Allegato_A_Zona_Sud_Ferrovia_e_Centro_Storico.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "06:00",
+          "end": "09:00",
+          "startDayOffsetFromSourceDay": 0,
+          "endDayOffsetFromSourceDay": 0
+        },
+        "rules": [
+          {
+            "material": "organico",
+            "sourceWeekdays": [
+              1,
+              3,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "carta_e_cartone",
+            "sourceWeekdays": [
+              2
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              4
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              5
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              1
+            ],
+            "frequency": "weekly",
+            "requiresLaterNoticeReview": true
+          }
+        ],
+        "organic": {
+          "mode": "collection_in_rules"
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "Guida in percorso di pubblicazione 2023; vetro da confrontare con avvisi del 2025, ambito territoriale e adesione dell’utenza."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "domestiche-agro-e1-e2-e3",
+        "label": "Agro E1–E2–E3",
+        "userType": "domestic",
+        "sourcePage": "https://www.multiservizispa.com/utenze-domestiche-agro-e1-e2-e3/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2025/08/rev2025_PIEGHEVOLE-UD-AGRO-E1-E2-E3.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE1-E2-E3)_Agro.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "21:00",
+          "end": "24:00",
+          "startDayOffsetFromSourceDay": -1,
+          "endDayOffsetFromSourceDay": -1
+        },
+        "rules": [
+          {
+            "material": "carta_e_cartone",
+            "sourceWeekdays": [
+              1
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              1
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              2
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              2
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "organic": {
+          "mode": "home_composting",
+          "pickup": false
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "La fase dell’alternanza quindicinale non è determinabile dalla sola guida."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "domestiche-agro-e4-e5-e6",
+        "label": "Agro E4–E5–E6",
+        "userType": "domestic",
+        "sourcePage": "https://www.multiservizispa.com/utenze-domestiche-agro-e4-e5-e6/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2025/08/rev2025_PIEGHEVOLE-UD-AGRO-E4-E5-E6.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE4-E5-E6)_Agro.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "21:00",
+          "end": "24:00",
+          "startDayOffsetFromSourceDay": -1,
+          "endDayOffsetFromSourceDay": -1
+        },
+        "rules": [
+          {
+            "material": "carta_e_cartone",
+            "sourceWeekdays": [
+              3
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              3
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              4
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              4
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "organic": {
+          "mode": "home_composting",
+          "pickup": false
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "La fase dell’alternanza quindicinale non è determinabile dalla sola guida."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "domestiche-agro-e7-e8-e9",
+        "label": "Agro E7–E8–E9",
+        "userType": "domestic",
+        "sourcePage": "https://www.multiservizispa.com/utenze-domestiche-agro-e7-e8-e9/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2025/08/rev2025_PIEGHEVOLE-UD-AGRO-E7-E8-E9.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE7-E8-E9)_Agro.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "21:00",
+          "end": "24:00",
+          "startDayOffsetFromSourceDay": -1,
+          "endDayOffsetFromSourceDay": -1
+        },
+        "rules": [
+          {
+            "material": "carta_e_cartone",
+            "sourceWeekdays": [
+              5
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              5
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              6
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "organic": {
+          "mode": "home_composting",
+          "pickup": false
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "La fase dell’alternanza quindicinale non è determinabile dalla sola guida."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "aziende-urbano",
+        "label": "Utenze non domestiche urbane",
+        "userType": "business",
+        "sourcePage": "https://www.multiservizispa.com/utenze-non-domestiche/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2023/12/CALENDARIO-UND.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU_Urbano.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "21:00",
+          "end": "06:00",
+          "startDayOffsetFromSourceDay": -1,
+          "endDayOffsetFromSourceDay": 0
+        },
+        "rules": [
+          {
+            "material": "organico",
+            "sourceWeekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "carta_e_cartoncino",
+            "sourceWeekdays": [
+              2
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "imballaggi_in_cartone",
+            "sourceWeekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              1,
+              3,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              2,
+              4,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              1,
+              3,
+              5
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "organic": {
+          "mode": "collection_in_rules"
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "La copertina del PDF indica valido da novembre 2022: verificare avvisi successivi prima dell’automazione."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "aziende-food",
+        "label": "Utenze non domestiche Food",
+        "userType": "business-food",
+        "sourcePage": "https://www.multiservizispa.com/utenze-non-domestiche-food/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2023/12/CALENDARIO-UND_FOOD.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU_Urbano.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "21:00",
+          "end": "06:00",
+          "startDayOffsetFromSourceDay": -1,
+          "endDayOffsetFromSourceDay": 0
+        },
+        "rules": [
+          {
+            "material": "organico",
+            "sourceWeekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "carta_e_cartoncino",
+            "sourceWeekdays": [
+              2
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "imballaggi_in_cartone",
+            "sourceWeekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              1,
+              3,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              2,
+              4,
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              1,
+              3,
+              5
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "organic": {
+          "mode": "collection_in_rules"
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "La copertina del PDF indica valido da novembre 2022: verificare avvisi successivi prima dell’automazione."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "aziende-agro-e1-e2-e3",
+        "label": "Aziende Agro E1–E2–E3",
+        "userType": "business",
+        "sourcePage": "https://www.multiservizispa.com/utenze-non-domestiche-agro-e1-e2-e3/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2025/08/rev2025_CALENDARIO-UND-AGRO-E1-E2-E3.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE1-E2-E3)_Agro.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "21:00",
+          "end": "24:00",
+          "startDayOffsetFromSourceDay": -1,
+          "endDayOffsetFromSourceDay": -1
+        },
+        "rules": [
+          {
+            "material": "carta_e_cartone",
+            "sourceWeekdays": [
+              1
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              1
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              2
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              2
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "organic": {
+          "mode": "collection",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "La fase dell’alternanza quindicinale non è determinabile dalla sola guida."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "aziende-agro-e4-e5-e6",
+        "label": "Aziende Agro E4–E5–E6",
+        "userType": "business",
+        "sourcePage": "https://www.multiservizispa.com/utenze-non-domestiche-agro-e4-e5-e6/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2025/08/rev2025_CALENDARIO-UND-AGRO-E4-E5-E6.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE4-E5-E6)_Agro.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "21:00",
+          "end": "24:00",
+          "startDayOffsetFromSourceDay": -1,
+          "endDayOffsetFromSourceDay": -1
+        },
+        "rules": [
+          {
+            "material": "carta_e_cartone",
+            "sourceWeekdays": [
+              3
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              3
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              4
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              4
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "organic": {
+          "mode": "collection",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "La fase dell’alternanza quindicinale non è determinabile dalla sola guida."
+        ],
+        "readyForUnattendedReminders": false
+      },
+      {
+        "id": "aziende-agro-e7-e8-e9",
+        "label": "Aziende Agro E7–E8–E9",
+        "userType": "business",
+        "sourcePage": "https://www.multiservizispa.com/utenze-non-domestiche-agro-e7-e8-e9/",
+        "pdfUrl": "https://www.multiservizispa.com/wp-content/uploads/2025/08/rev2025_CALENDARIO-UND-AGRO-E7-E8-E9.pdf",
+        "mapUrl": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE7-E8-E9)_Agro.pdf",
+        "checkedAt": "2026-12-01",
+        "sourceWeekdayConvention": "ISO: lunedì=1, domenica=7",
+        "dayMeaningInRules": "collection",
+        "exposure": {
+          "start": "21:00",
+          "end": "24:00",
+          "startDayOffsetFromSourceDay": -1,
+          "endDayOffsetFromSourceDay": -1
+        },
+        "rules": [
+          {
+            "material": "carta_e_cartone",
+            "sourceWeekdays": [
+              5
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "vetro",
+            "sourceWeekdays": [
+              5
+            ],
+            "frequency": "biweekly",
+            "anchorDate": null
+          },
+          {
+            "material": "plastica_e_metalli",
+            "sourceWeekdays": [
+              6
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "material": "secco_residuo",
+            "sourceWeekdays": [
+              6
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "organic": {
+          "mode": "collection",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "warnings": [
+          "Verificare aggiornamenti ed eccezioni festive prima di generare promemoria operativi.",
+          "La fase dell’alternanza quindicinale non è determinabile dalla sola guida."
+        ],
+        "readyForUnattendedReminders": false
+      }
+    ],
+    "glassUpdate": {
+      "url": "https://www.multiservizispa.com/2025/03/27/raccolta-vetro-chiaro-e-scuro-da-aprile-si-alterna/",
+      "publishedAt": "2025-03-27",
+      "statedScope": "utenze domestiche del centro abitato",
+      "clearGlassAnchorAsPublished": "2025-04-07",
+      "darkGlassAnchorAsPublished": "2025-04-14",
+      "intervalDays": 14,
+      "doNotExtrapolateWithoutCheckingCurrentScope": true
+    }
+  },
+  "maps": {
+    "recommendation": "Punti di interesse con Indicazioni e consultazione dei PDF delle zone. Riconoscimento automatico di via/civico solo con confini aggiornati e validati.",
+    "geographicDatasetValidated": false,
+    "documents": [
+      {
+        "id": "mappa-centro-storico-sud",
+        "url": "https://www.multiservizispa.com/wp-content/uploads/2022/09/Allegato_A_Zona_Sud_Ferrovia_e_Centro_Storico.pdf"
+      },
+      {
+        "id": "mappa-agro-e1-e2-e3",
+        "url": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE1-E2-E3)_Agro.pdf"
+      },
+      {
+        "id": "mappa-agro-e4-e5-e6",
+        "url": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE4-E5-E6)_Agro.pdf"
+      },
+      {
+        "id": "mappa-agro-e7-e8-e9",
+        "url": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU(zonaE7-E8-E9)_Agro.pdf"
+      },
+      {
+        "id": "mappa-urbano",
+        "url": "https://www.multiservizispa.com/wp-content/uploads/2022/05/RaccoltaRSU_Urbano.pdf"
+      }
+    ],
+    "cautions": [
+      "Cartigli storici, anche 2019, in file pubblicati nel 2022.",
+      "Le legende delle mappe riportano anche sigle A1–A9, mentre le pagine correnti usano E1–E9.",
+      "I calendari nelle legende storiche non sostituiscono guide e avvisi più recenti."
+    ]
+  }
+}

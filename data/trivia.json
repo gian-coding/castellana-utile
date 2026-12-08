@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-01",
+  "sources": [
+    {
+      "id": "scoperta",
+      "name": "Grotte di Castellana · La scoperta",
+      "url": "https://www.grottedicastellana.it/scopri-le-grotte/la-scoperta/"
+    },
+    {
+      "id": "origine",
+      "name": "Grotte di Castellana · L’origine",
+      "url": "https://www.grottedicastellana.it/scopri-le-grotte/lorigine/"
+    },
+    {
+      "id": "itinerari",
+      "name": "Grotte di Castellana · Itinerari",
+      "url": "https://www.grottedicastellana.it/informazioni-utili/itinerari-di-visita/"
+    },
+    {
+      "id": "tradizioni",
+      "name": "Visit Castellana Grotte · Eventi e tradizioni",
+      "url": "https://www.visitcastellanagrotte.com/viaggio-in-puglia-fra-eventi-e-tradizioni/"
+    },
+    {
+      "id": "cultura",
+      "name": "Visit Castellana Grotte · Arte e cultura",
+      "url": "https://www.visitcastellanagrotte.com/vacanze-in-puglia/"
+    },
+    {
+      "id": "prodotti",
+      "name": "Visit Castellana Grotte · Sapori del territorio",
+      "url": "https://www.visitcastellanagrotte.com/prodotti-tipici-pugliesi/"
+    },
+    {
+      "id": "comunita",
+      "name": "Tradizione locale · contributo della comunità",
+      "kind": "local-knowledge",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "questions": [
+    {
+      "id": "castellana-1",
+      "category": "Storia",
+      "question": "In quale data Franco Anelli iniziò l’esplorazione che rivelò le Grotte di Castellana?",
+      "options": [
+        "23 gennaio 1938",
+        "11 gennaio 1691",
+        "25 aprile 1945",
+        "2 giugno 1960"
+      ],
+      "answer": 0,
+      "explanation": "Il 23 gennaio 1938 Anelli scese nella Grave e raggiunse la caverna che sarebbe stata chiamata dei Monumenti.",
+      "sourceId": "scoperta"
+    },
+    {
+      "id": "castellana-2",
+      "category": "Storia",
+      "question": "Chi affiancò Franco Anelli nelle esplorazioni a partire dal 25 gennaio 1938?",
+      "options": [
+        "Vito Matarrese",
+        "Vincenzo Fato",
+        "Gianvito Tacconi",
+        "Alberto Tomaselli"
+      ],
+      "answer": 0,
+      "explanation": "L’operaio castellanese Vito Matarrese continuò poi le esplorazioni e raggiunse la Grotta Bianca.",
+      "sourceId": "scoperta"
+    },
+    {
+      "id": "castellana-3",
+      "category": "Storia",
+      "question": "Chi raggiunse la Grotta Bianca nel 1939?",
+      "options": [
+        "Vito Matarrese",
+        "Franco Anelli",
+        "Dante Alighieri",
+        "Frà Luca Principino"
+      ],
+      "answer": 0,
+      "explanation": "Dopo la partenza di Anelli, Matarrese proseguì le esplorazioni e nel 1939 raggiunse la Grotta Bianca.",
+      "sourceId": "scoperta"
+    },
+    {
+      "id": "castellana-4",
+      "category": "Grotte",
+      "question": "Come si chiama la grande voragine d’ingresso alle Grotte?",
+      "options": [
+        "La Grave",
+        "La Lama",
+        "Il Pulo Rosso",
+        "La Foiba Bianca"
+      ],
+      "answer": 0,
+      "explanation": "La Grave era conosciuta da secoli e compare in racconti popolari e documenti precedenti alla scoperta del sistema sotterraneo.",
+      "sourceId": "scoperta"
+    },
+    {
+      "id": "castellana-5",
+      "category": "Grotte",
+      "question": "Quale fenomeno ha formato il sistema di cavità di Castellana?",
+      "options": [
+        "Il carsismo",
+        "Il vulcanismo",
+        "L’erosione dei ghiacciai",
+        "La caduta di un meteorite"
+      ],
+      "answer": 0,
+      "explanation": "Le acque, attraversando le fratture, hanno disciolto il calcare e allargato progressivamente i condotti.",
+      "sourceId": "origine"
+    },
+    {
+      "id": "castellana-6",
+      "category": "Grotte",
+      "question": "Quale roccia è al centro dell’origine delle Grotte di Castellana?",
+      "options": [
+        "Il calcare",
+        "Il granito",
+        "Il basalto",
+        "L’ossidiana"
+      ],
+      "answer": 0,
+      "explanation": "Il carsismo agisce soprattutto sui calcari; l’acqua ne dissolve gradualmente la massa lungo le fratture.",
+      "sourceId": "origine"
+    },
+    {
+      "id": "castellana-7",
+      "category": "Grotte",
+      "question": "Nelle Grotte, come si chiamano le concrezioni che pendono dal soffitto?",
+      "options": [
+        "Stalattiti",
+        "Stalagmiti",
+        "Doline",
+        "Gravine"
+      ],
+      "answer": 0,
+      "explanation": "Le stalattiti crescono dalla volta; le stalagmiti dal pavimento. Quando si uniscono formano una colonna.",
+      "sourceId": "origine"
+    },
+    {
+      "id": "castellana-8",
+      "category": "Grotte",
+      "question": "Che cosa si forma quando una stalattite e una stalagmite si uniscono?",
+      "options": [
+        "Una colonna",
+        "Una dolina",
+        "Un fossile",
+        "Una voragine"
+      ],
+      "answer": 0,
+      "explanation": "Il lento deposito di carbonato di calcio può far incontrare le due concrezioni e formare una colonna.",
+      "sourceId": "origine"
+    },
+    {
+      "id": "castellana-9",
+      "category": "Grotte",
+      "question": "A quale profondità media si sviluppa il sistema delle Grotte, secondo il sito ufficiale?",
+      "options": [
+        "Circa 70 metri",
+        "Circa 7 metri",
+        "Circa 700 metri",
+        "Circa 1.700 metri"
+      ],
+      "answer": 0,
+      "explanation": "Il sito ufficiale descrive un sistema di circa tre chilometri a una profondità media di 70 metri.",
+      "sourceId": "origine"
+    },
+    {
+      "id": "castellana-10",
+      "category": "Tradizioni",
+      "question": "In quale notte si celebrano tradizionalmente i Fanòve?",
+      "options": [
+        "Fra l’11 e il 12 gennaio",
+        "Fra il 14 e il 15 agosto",
+        "Fra il 31 ottobre e il 1° novembre",
+        "Fra il 24 e il 25 dicembre"
+      ],
+      "answer": 0,
+      "explanation": "Visit Castellana colloca la tradizione dei grandi falò nella notte fra l’11 e il 12 gennaio.",
+      "sourceId": "tradizioni"
+    },
+    {
+      "id": "castellana-11",
+      "category": "Tradizioni",
+      "question": "A chi sono dedicati i Fanòve?",
+      "options": [
+        "Maria Santissima della Vetrana",
+        "San Leone Magno",
+        "Santa Lucia",
+        "San Cataldo"
+      ],
+      "answer": 0,
+      "explanation": "I grandi fuochi di gennaio sono dedicati alla Patrona, Maria Santissima della Vetrana.",
+      "sourceId": "tradizioni"
+    },
+    {
+      "id": "castellana-12",
+      "category": "Tradizioni",
+      "question": "Che cosa arde nelle piazze e nei quartieri durante i Fanòve?",
+      "options": [
+        "Grandi cataste di legna",
+        "Lanterne di carta sul mare",
+        "Torri di cera",
+        "Barche di paglia"
+      ],
+      "answer": 0,
+      "explanation": "La festa riunisce la comunità attorno a monumentali cataste di legna, con canti, balli e sapori locali.",
+      "sourceId": "tradizioni"
+    },
+    {
+      "id": "castellana-13",
+      "category": "Tradizioni",
+      "question": "Quando cade tradizionalmente la Festa d’Aprile?",
+      "options": [
+        "L’ultima domenica di aprile",
+        "Il primo lunedì di aprile",
+        "Sempre il 25 aprile",
+        "La seconda domenica di maggio"
+      ],
+      "answer": 0,
+      "explanation": "Il portale turistico comunale indica l’ultima domenica di aprile per la festa patronale. Il programma di ogni anno va consultato separatamente.",
+      "sourceId": "tradizioni"
+    },
+    {
+      "id": "castellana-14",
+      "category": "Tradizioni",
+      "question": "Quale opera ispira lo spettacolo Hell in the Cave?",
+      "options": [
+        "L’Inferno della Divina Commedia",
+        "L’Orlando furioso",
+        "I promessi sposi",
+        "L’Odissea"
+      ],
+      "answer": 0,
+      "explanation": "Nella Grave lo spettacolo mette in scena l’Inferno dantesco fra danza, luci e suoni.",
+      "sourceId": "tradizioni"
+    },
+    {
+      "id": "castellana-15",
+      "category": "Sapori",
+      "question": "Quali ingredienti caratterizzano l’impanata castellanese?",
+      "options": [
+        "Purea di fave, cicorie e pane in pezzi",
+        "Riso, patate e cozze",
+        "Pane, pomodoro e tonno",
+        "Castagne e cioccolato"
+      ],
+      "answer": 0,
+      "explanation": "L’impanata è un piatto della tradizione contadina con purea di fave, cicorie e pane in pezzi, condito con olio. Le cipolle sono un’aggiunta facoltativa.",
+      "sourceId": "prodotti",
+      "editorialNotes": "Pane in pezzi e cipolle facoltative: integrazione della ricetta fornita dall’utente il 1 dicembre 2026."
+    },
+    {
+      "id": "castellana-16",
+      "category": "Sapori",
+      "question": "A quale specialità locale è dedicata una sagra di Castellana?",
+      "options": [
+        "L’impanata",
+        "La bagna cauda",
+        "Il cacciucco",
+        "I canederli"
+      ],
+      "answer": 0,
+      "explanation": "La sagra valorizza l’impanata, uno dei piatti simbolo della cucina castellanese.",
+      "sourceId": "prodotti"
+    },
+    {
+      "id": "castellana-17",
+      "category": "Luoghi",
+      "question": "Quale chiesa è la Chiesa Matrice di Castellana?",
+      "options": [
+        "San Leone Magno",
+        "Santa Maria del Caroseno",
+        "Madonna della Grotta",
+        "San Nicola di Genna"
+      ],
+      "answer": 0,
+      "explanation": "San Leone Magno è la Chiesa Matrice, nel cuore del borgo antico.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-18",
+      "category": "Storia",
+      "question": "Quale funzione aveva in origine la torre divenuta campanile di San Leone Magno?",
+      "options": [
+        "Torre di difesa",
+        "Faro costiero",
+        "Osservatorio meteorologico",
+        "Mulino a vento"
+      ],
+      "answer": 0,
+      "explanation": "Il portale turistico descrive la torre normanna di difesa poi trasformata in torre campanaria.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-19",
+      "category": "Luoghi",
+      "question": "Quale chiesa è conosciuta anche come Chiesa del Purgatorio?",
+      "options": [
+        "Santa Maria del Suffragio",
+        "San Francesco da Paola",
+        "Il Caroseno",
+        "San Leone Magno"
+      ],
+      "answer": 0,
+      "explanation": "Santa Maria del Suffragio è nota come Chiesa del Purgatorio e conserva numerose opere di Vincenzo Fato.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-20",
+      "category": "Storia",
+      "question": "Quale pittore castellanese dipinse opere conservate nella chiesa del Purgatorio?",
+      "options": [
+        "Vincenzo Fato",
+        "Caravaggio",
+        "Giotto",
+        "Giorgio de Chirico"
+      ],
+      "answer": 0,
+      "explanation": "Il portale turistico ricorda Vincenzo Fato (1705–1788) e le sue tele nella chiesa del Suffragio.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-21",
+      "category": "Luoghi",
+      "question": "Il Palazzo Municipale nacque come…",
+      "options": [
+        "Convento dei Francescani",
+        "Castello sul mare",
+        "Stazione ferroviaria",
+        "Teatro d’opera"
+      ],
+      "answer": 0,
+      "explanation": "L’edificio conserva un chiostro della fine del XVI secolo e ambienti dell’antico convento.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-22",
+      "category": "Storia",
+      "question": "Chi affrescò le volte degli ambienti oggi destinati a Sala Consiliare e Sala delle Cerimonie?",
+      "options": [
+        "Alberto Tomaselli",
+        "Franco Anelli",
+        "Vincenzo Longo",
+        "Gianvito Tacconi"
+      ],
+      "answer": 0,
+      "explanation": "Il portale turistico attribuisce ad Alberto Tomaselli gli affreschi dei due grandi ambienti del Palazzo Municipale.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-23",
+      "category": "Luoghi",
+      "question": "In quale piazza si trova la Torre dell’Orologio?",
+      "options": [
+        "Piazza Nicola e Costa",
+        "Piazza del Plebiscito",
+        "Piazza San Marco",
+        "Piazza della Signoria"
+      ],
+      "answer": 0,
+      "explanation": "La Torre dell’Orologio è il monumento simbolo di Piazza Nicola e Costa.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-24",
+      "category": "Storia",
+      "question": "A quale anno risale la Torre dell’Orologio, secondo Visit Castellana?",
+      "options": [
+        "1848",
+        "1171",
+        "1492",
+        "1938"
+      ],
+      "answer": 0,
+      "explanation": "Il portale turistico comunale data la costruzione al 1848.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-25",
+      "category": "Storia",
+      "question": "Da chi prendono nome Nicola e Costa, nell’omonima piazza?",
+      "options": [
+        "Due coloni otrantini",
+        "Due speleologi triestini",
+        "Due frati francescani",
+        "Due architetti veneziani"
+      ],
+      "answer": 0,
+      "explanation": "Visit Castellana racconta che nel 1171 l’abate Eustasio donò quelle terre ai coloni otrantini Nicola e Costa.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-26",
+      "category": "Luoghi",
+      "question": "Quale altro nome identifica la Curia Baronale?",
+      "options": [
+        "Casa del Governatore",
+        "Palazzo delle Poste",
+        "Casa del Marinaio",
+        "Torre del Sale"
+      ],
+      "answer": 0,
+      "explanation": "La Curia Baronale è chiamata anche Municipio Vecchio o Casa del Governatore.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-27",
+      "category": "Luoghi",
+      "question": "Quale nome porta la scultura sulla Torre Nuova?",
+      "options": [
+        "Maria la Castellana",
+        "Bianca la Speleologa",
+        "La Regina del Mare",
+        "La Dama dei Trulli"
+      ],
+      "answer": 0,
+      "explanation": "La scultura è chiamata Maria la Castellana o La Castellana; il suo racconto appartiene alla leggenda locale.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-28",
+      "category": "Storia",
+      "question": "La villa comunale Tacconi nacque grazie alla donazione di…",
+      "options": [
+        "Gianvito Tacconi",
+        "Vito Matarrese",
+        "Franco Anelli",
+        "Vincenzo Fato"
+      ],
+      "answer": 0,
+      "explanation": "Gianvito Tacconi, tornato dopo l’emigrazione in America, lasciò una donazione alla comunità. I lavori iniziarono nel 1934.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-29",
+      "category": "Luoghi",
+      "question": "Quale chiesa castellanese è ipogea?",
+      "options": [
+        "Madonna della Grotta",
+        "Santa Maria del Caroseno",
+        "San Francesco d’Assisi",
+        "San Leone Magno"
+      ],
+      "answer": 0,
+      "explanation": "Vicino ai giardini pubblici, una lunga scalinata conduce alla chiesa nella grotta carsica.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-30",
+      "category": "Luoghi",
+      "question": "Su quale largo si affaccia la chiesa di San Giuseppe?",
+      "options": [
+        "Largo Porta Grande",
+        "Largo Argentina",
+        "Largo Castello Svevo",
+        "Largo della Marina"
+      ],
+      "answer": 0,
+      "explanation": "La chiesa di San Francesco da Paola, più conosciuta in paese come chiesa di San Giuseppe, si affaccia su Largo Porta Grande, antico ingresso alla città.",
+      "sourceId": "cultura",
+      "editorialNotes": "Denominazione locale San Giuseppe indicata dall’utente il 1 dicembre 2026; la fonte turistica la elenca come San Francesco da Paola."
+    },
+    {
+      "id": "castellana-31",
+      "category": "Storia",
+      "question": "Il Santuario della Vetrana fu costruito come ringraziamento per la liberazione da quale calamità?",
+      "options": [
+        "La peste del 1691",
+        "Il terremoto del 1908",
+        "L’eruzione del 79 d.C.",
+        "L’alluvione del 1966"
+      ],
+      "answer": 0,
+      "explanation": "La tradizione religiosa lega il santuario alla liberazione dalla peste del 1691, attribuita all’intercessione della Madonna della Vetrana.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-32",
+      "category": "Luoghi",
+      "question": "Che cosa si conservava nella neviera di San Nicola di Genna?",
+      "options": [
+        "La neve invernale",
+        "L’olio nuovo",
+        "Il grano per la semina",
+        "Il vino delle feste"
+      ],
+      "answer": 0,
+      "explanation": "Nei pressi della chiesa rurale si trova la neviera, un vano ipogeo datato 1788 per conservare la neve.",
+      "sourceId": "cultura"
+    },
+    {
+      "id": "castellana-colori",
+      "category": "Tradizioni",
+      "question": "Quali sono i colori di Castellana, come il velo della Madonna della Vetrana?",
+      "options": [
+        "Blu e argento",
+        "Blu e oro",
+        "Rosso e argento",
+        "Bianco e verde"
+      ],
+      "answer": 0,
+      "explanation": "I colori di Castellana sono il blu e l’argento, come il velo della Madonna della Vetrana, Patrona della città. Sono anche i colori che accompagnano questa guida.",
+      "sourceId": "comunita",
+      "editorialNotes": "Informazione locale fornita dall’utente il 1 dicembre 2026."
+    }
+  ]
+}

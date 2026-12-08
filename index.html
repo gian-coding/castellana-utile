@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203e9c">
+  <meta name="description" content="Castellana Grotte, ogni giorno. Servizi, eventi, luoghi e informazioni utili in un solo posto. Un progetto indipendente, gratuito e senza pubblicità.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Castellana Utile — Il paese, a portata di mano</title>
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./extras.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <header class="masthead">
+    <div class="utility-line"><span>CASTELLANA GROTTE, PUGLIA</span><button data-action="about">UNA GUIDA INDIPENDENTE</button><a href="tel:112">Emergenze <strong>112 ↗</strong></a></div>
+    <div class="masthead-main">
+      <a class="brand" href="#oggi" aria-label="Castellana Utile, pagina iniziale"><img class="brand-crest" src="./assets/stemma-castellana-utile.png" alt="" width="72" height="72"><span>castellana <span class="brand-light">utile<span class="brand-dot">.</span></span></span></a>
+      <p class="masthead-note">Blu e argento.<br>Una storia di paese.</p>
+      <div class="topbar-actions"><span id="connection" class="connection" role="status"></span><button id="install-button" aria-label="Installa Castellana Utile" class="button button-small button-outline" data-action="install"><span data-icon="download"></span><span>Portala con te</span></button></div>
+    </div>
+    <nav id="navigation" aria-label="Navigazione principale"></nav>
+  </header>
+  <div class="app-shell">
+    <main id="main" tabindex="-1">
+      <div id="page-heading"></div>
+      <form id="search-form" class="search-box" role="search">
+        <label for="search-input" class="sr-only">Cerca servizi, luoghi, eventi e notizie</label>
+        <span class="search-label">CERCHI QUALCOSA?</span><span data-icon="search"></span>
+        <input id="search-input" name="q" type="search" placeholder="Una farmacia, un ufficio, un posto da scoprire…" autocomplete="off" maxlength="150">
+        <kbd aria-hidden="true">/</kbd>
+        <button type="button" id="clear-search" class="icon-button" aria-label="Cancella ricerca" hidden><span data-icon="close"></span></button>
+      </form>
+      <div id="content"><div class="loading-state" role="status">Un momento, prepariamo Castellana…</div></div>
+      <noscript><div class="empty-state"><h2>Attiva JavaScript per usare la ricerca e i servizi.</h2><p>Puoi comunque visitare il <a href="https://www.comune.castellanagrotte.ba.it/it">sito del Comune</a> o chiamare il <a href="tel:112">112 per le emergenze</a>.</p></div></noscript>
+      <footer class="footer"><span class="footer-signature">Ci vediamo in paese<span aria-hidden="true">↗</span></span><p>Castellana Utile. Una guida indipendente,<br>fatta per chi vive qui e per chi passa.</p><div><button data-action="about">Il progetto, le fonti e la privacy</button><a href="./admin.html">Gestisci contenuti ↗</a></div></footer>
+    </main>
+  </div>
+  <nav id="mobile-navigation" class="mobile-nav" aria-label="Navigazione mobile"></nav>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow">CASTELLANA UTILE</span><button class="icon-button" data-action="close-dialog" aria-label="Chiudi finestra"><span data-icon="close"></span></button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

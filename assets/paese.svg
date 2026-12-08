@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500">
+<defs><pattern id="paper" width="7" height="9" patternUnits="userSpaceOnUse"><path d="m1 2 1 2m3 3 1 1" stroke="#edf1f7" stroke-width=".8" opacity=".18"/></pattern><pattern id="stone" width="29" height="13" patternUnits="userSpaceOnUse"><path d="M2 11h17M23 2h5" stroke="#203e9c" opacity=".16" stroke-width="1"/></pattern></defs>
+<path fill="#203e9c" d="M0 0h640v500H0z"/>
+<path d="M37 39h87m-87 8h55" stroke="#edf1f7" stroke-width="2"/><text x="38" y="70" font-family="monospace" font-size="9" fill="#edf1f7" letter-spacing="2">SOTTO LO STESSO CIELO</text>
+<path d="m158 500-6-249C147 117 225 42 333 47c105 5 174 78 172 206l-5 247Z" fill="#d7dde7"/><path d="m158 500-6-249C147 117 225 42 333 47c105 5 174 78 172 206l-5 247Z" fill="url(#stone)"/>
+<path d="m222 500-3-241c-1-92 38-146 111-145 71 1 112 58 112 145l-2 241Z" fill="#112758"/><path d="M267 500V287c0-72 23-112 64-112 44 0 68 44 68 112v213Z" fill="#203e9c"/><path d="M314 500V325a18 18 0 0 1 36 0v175Z" fill="#f4f7fc"/>
+<path d="M288 500v-29h42v-30h-18v-29h40v-29h-18v-29h38v146Z" fill="#aab8cf"/><path d="M290 471h40m-17-30h38m-15-29h35m-35-29h36" stroke="#d7dde7" stroke-width="2"/>
+<path d="M167 257h50m-48-40 49 8m-38-49 45 17m-23-57 39 28m-7-61 30 39m8-57 19 44m17-54 6 49m27-43-6 45m36-33-17 43m44-21-25 34m48-7-36 26m47 7-42 15m46 24-45 4" stroke="#203e9c" stroke-width="2"/>
+<path d="M443 500h57V258c0-129-65-201-167-206" fill="none" stroke="#97a7c0" stroke-width="7" opacity=".5"/>
+<path d="M526 45c25-14 62 4 67 29 7 29-15 58-42 59-34 2-62-22-56-51 3-17 14-29 31-37Z" fill="#aab8cf"/><path d="m519 38-9-17m47 16 4-20m34 40 17-8m-13 42 22 4m-33 31 15 17m-46-8-2 21m-33-27-15 17m-16-51-23 3m28-35-16-11" stroke="#aab8cf" stroke-width="3"/>
+<path d="M48 479c22-67 36-118 65-175m-36 98c-46-9-51-34-48-59 33 5 59 17 48 59Zm14-35c-4-47 16-66 44-75 4 35-12 58-44 75Zm-29 77c-40-2-54-26-55-50 29-1 53 12 55 50Zm42-103c-27-26-27-53-13-75 23 17 30 47 13 75Z" fill="#d7dde7" stroke="#d7dde7" stroke-width="3"/><path d="M77 398 40 355m52 6 34-56m-65 133-42-32m85-69-9-54" stroke="#203e9c" stroke-width="2"/>
+<path d="M537 385h58v89h-58zm-12 89h82v9h-82z" fill="#f4f7fc"/><path d="M557 385v-50m0 24c-32-10-38-39-27-57 24 8 37 26 27 57Zm3-15c-4-30 16-48 36-49 5 23-12 46-36 49Z" fill="#c5ccd8"/>
+<path d="M0 0h640v500H0z" fill="url(#paper)"/><path d="M40 119v36m-4-32 8 27m123 325-1-75m331-23-1 91" stroke="#edf1f7" stroke-width="1" opacity=".5"/>
+</svg>
