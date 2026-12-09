@@ -88,3 +88,12 @@ Non sono state effettuate installazioni su dispositivi fisici, pubblicazioni su 
 - Non viene riportato un livello di allerta locale corrente: viene richiesto di consultare validità e zone della Puglia nel bollettino. Le comunicazioni locali restano attribuite al Comune.
 - Superati 22 test JavaScript, controllo sintassi, validazione dei contenuti e build. Nessun collegamento InfoAlert nei file pubblici aggiornati; cache v16.
 - Browser: Home con entrambi i collegamenti corretti; ricerca “allerta” restituisce la scheda del bollettino con fonte e controllo del 02/12/2026. Nessun errore nella console.
+
+## Noi Per e volontariato — 9 dicembre 2026
+
+- Verificati sito ufficiale noiper.it, pagine Contatti e Collabora con noi e canali social indicati dall’associazione. Inseriti solo recapiti pubblicati; nessun vecchio requisito ISEE o orario presentato come attuale.
+- Aggiunti menu Volontariato (Aiuto su mobile), richiamo in Home e pagina Noi Per OdV con attività, telefono, sede, email, iniziative e collegamenti per chiedere informazioni o collaborare. Scheda disponibile anche nella ricerca e nei preferiti. Nessun social incorporato o invio di moduli.
+- Browser: ricerca “Noiper” e “Noi Per”, apertura da Home e preferiti, salvataggio e rimozione verificati; riferimenti e destinazioni dei link controllati. Corretto il rientro dalla ricerca quando il collegamento punta alla pagina già selezionata.
+- Layout verificato al viewport ordinario e a 390 e 320 px, senza scorrimento orizzontale; menu mobile con sei voci. Nessun errore nella console.
+- Superati 22 test JavaScript e 12 Python, validazione archivio, controllo sintassi e build statica. Cache offline aggiornata a v17.
+- Sorgenti e build preparati per la pubblicazione tramite GitHub Actions.

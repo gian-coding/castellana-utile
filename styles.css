@@ -379,7 +379,7 @@ dialog ul, dialog ol { padding-left: 20px; }
   .footer p { font-size: 8px; max-width: 180px; }
   .footer > div { width: 100%; margin: 0; align-items: flex-start; flex-direction: row; flex-wrap: wrap; justify-content: space-between; font-size: 8px; }
   .mobile-nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-around; z-index: 25; border-top: 2px solid var(--blue); background: var(--paper); padding: 8px 7px max(9px,env(safe-area-inset-bottom)); box-shadow: 0 -3px 0 #f2f4f7a0; }
-  .mobile-nav a { flex: 1; display: flex; align-items: center; flex-direction: column; gap: 4px; color: #58667d; font: 8px var(--mono); padding: 5px 2px; }
+  .mobile-nav a { flex: 1; min-width: 0; display: flex; align-items: center; flex-direction: column; gap: 4px; color: #58667d; font: 8px var(--mono); padding: 5px 2px; }
   .mobile-nav .icon { width: 20px; height: 20px; }
   .mobile-nav a.active { color: var(--blue); font-weight: 700; }
   .mobile-nav a.active::before { content: ""; width: 5px; height: 5px; background: var(--accent); border-radius: 50%; position: absolute; top: -4px; }
@@ -490,3 +490,53 @@ dialog ul, dialog ol { padding-left: 20px; }
 .event-calendar-empty { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 0; border-top: 1px solid var(--line); margin-bottom: 34px; }
 .event-calendar-empty h3 { font: 400 23px/1.3 var(--serif); margin: 0 0 8px; }
 .event-calendar-empty p { font-size: 12px; line-height: 1.8; color: var(--muted); margin: 0; }
+
+/* Volontariato: una scheda di paese, con contatti subito visibili. */
+.volunteer-teaser { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 28px 30px; margin-bottom: 42px; border-block: 1px solid #748770; border-left: 5px solid #536f51; background: var(--sage); }
+.volunteer-teaser .eyebrow { color: #3e583d; }
+.volunteer-teaser h2 { font: 400 34px/1.15 var(--serif); margin: 10px 0; }
+.volunteer-teaser p:last-child { font-size: 12px; line-height: 1.8; max-width: 600px; }
+.volunteer-teaser .button { flex: none; }
+.volunteer-profile { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); border: 1px solid var(--line); border-top: 4px solid #536f51; margin-bottom: 38px; background: #ffffff60; }
+.volunteer-story { padding: 30px; min-width: 0; }
+.volunteer-story .card-top { margin-bottom: 16px; }
+.volunteer-story h2 { font: 400 76px/1 var(--serif); letter-spacing: -3px; color: #3e583d; }
+.volunteer-story h2 > span { display: block; font: 10px/1.5 var(--mono); text-transform: uppercase; letter-spacing: 1px; margin-top: 12px; color: var(--muted); }
+.volunteer-lead { font-size: 15px; line-height: 1.85; margin: 24px 0; max-width: 600px; }
+.volunteer-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.volunteer-note { font-size: 11px; line-height: 1.8; color: var(--muted); margin-top: 20px; max-width: 550px; }
+.volunteer-contacts { background: var(--sage); padding: 30px; min-width: 0; border-left: 1px solid #aab9a4; }
+.volunteer-contacts h3 { font: 400 27px/1.2 var(--serif); }
+.volunteer-contacts dl { margin: 24px 0; }
+.volunteer-contacts dl > div { border-top: 1px solid #afbdab; padding-block: 12px; }
+.volunteer-contacts dt { font: 9px var(--mono); text-transform: uppercase; letter-spacing: .6px; margin-bottom: 6px; }
+.volunteer-contacts dd { margin: 0; font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+.volunteer-contacts .source-note { margin-top: 24px; }
+.volunteer-activity-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; margin-bottom: 36px; }
+.volunteer-activity-grid article { padding: 20px; border-top: 2px solid var(--accent); background: #edcbb84d; }
+.volunteer-activity-grid article:nth-child(2) { border-color: #8a6b27; background: #e2bd632b; }
+.volunteer-activity-grid article:nth-child(3) { border-color: #536f51; background: #dde5d580; }
+.volunteer-activity-grid h3 { font: 400 26px/1.15 var(--serif); margin: 14px 0 12px; }
+.volunteer-activity-grid p { font-size: 12px; line-height: 1.85; }
+.volunteer-follow { border-block: 1px solid var(--line); padding-block: 24px; margin-bottom: 36px; display: flex; justify-content: space-between; align-items: center; gap: 25px; }
+.volunteer-follow h2 { font: 400 28px/1.2 var(--serif); margin-bottom: 8px; }
+.volunteer-follow p { font-size: 12px; color: var(--muted); max-width: 460px; }
+.volunteer-social { display: flex; flex-wrap: wrap; gap: 16px 22px; }
+@media (max-width: 1000px) {
+  .volunteer-teaser, .volunteer-follow { align-items: flex-start; flex-direction: column; gap: 20px; }
+  .volunteer-profile { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); }
+  .volunteer-story, .volunteer-contacts { padding: 24px; }
+}
+@media (max-width: 700px) {
+  .volunteer-teaser { padding: 22px 18px; margin-bottom: 34px; }
+  .volunteer-teaser h2 { font-size: 30px; }
+  .volunteer-teaser .button { font-size: 10px; }
+  .volunteer-profile, .volunteer-activity-grid { grid-template-columns: minmax(0,1fr); }
+  .volunteer-story, .volunteer-contacts { padding: 22px 18px; }
+  .volunteer-story h2 { font-size: 62px; }
+  .volunteer-lead { font-size: 13px; }
+  .volunteer-contacts { border-left: 0; border-top: 1px solid #aab9a4; }
+  .volunteer-activity-grid { gap: 16px; }
+  .volunteer-actions { align-items: flex-start; flex-direction: column; }
+  .volunteer-actions .button { font-size: 11px; }
+}

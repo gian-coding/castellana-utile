@@ -24,6 +24,7 @@ Non aprire `index.html` con un semplice doppio clic: i moduli JavaScript e i dat
 - Home con servizi prioritari, avvisi e percorsi di scoperta.
 - Ricerca unica per parole, accenti e parole chiave tra servizi, luoghi, eventi, associazioni e avvisi.
 - Servizi con filtri per categoria e collegamenti ufficiali.
+- Volontariato: sezione Noi Per OdV con dispensa sociale, recupero alimentare, contatti pubblici e link per collaborare. Riferimenti verificati il 9 dicembre 2026 sul sito ufficiale noiper.it; nessun modulo o social incorporato.
 - Preferiti conservati nel browser, senza account.
 - Farmacie: sei schede con contatti Federfarma, sette ricerche giornaliere PagineGialle (2–8 dicembre 2026 nella copia iniziale) e reperibilità separata da FarmacieDiTurno.org (1–11 dicembre 2026). Pulsanti per i prossimi sette giorni, fonti e date esplicite; le date non coperte non mostrano turni vecchi.
 - Raccolta: dieci profili Multiservizi con esposizione e ritiro distinti, PDF e mappe delle zone, gestione separata delle alternanze quindicinali di carta e vetro.

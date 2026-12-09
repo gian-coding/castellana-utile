@@ -1,5 +1,5 @@
 /* Keep this version in sync when changing the offline shell. */
-const CACHE='castellana-utile-allerta-fonte-v16';
+const CACHE='castellana-utile-volontariato-v17';
 const BASE=new URL('./',self.location.href);
 const SHELL=['./','./index.html','./styles.css','./app.js','./core.js','./extras.js','./quiz-core.js','./services-core.js','./local-map.js','./extras.css','./data/services.json','./data/streets.json','./data/trivia.json','./admin.html','./admin.js','./manifest.webmanifest','./data/site.json','./assets/favicon.png','./assets/stemma-castellana-utile.png','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-maskable.png','./assets/paese.svg','./assets/grave-illustrata.png','./assets/grotte.svg','./assets/centro.svg'].map(path=>new URL(path,BASE).href);
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(SHELL);await self.skipWaiting();})());});

@@ -72,6 +72,13 @@
       "url": "https://www.paginegialle.it/farmacie-turno/castellana_grotte_(ba)/02-12-2026/DAYTIME",
       "checkedAt": "2026-12-02",
       "description": "Ricerche per sette date distinte, solo le schede note di Castellana Grotte. Gli orari possono comprendere servizio di turno."
+    },
+    {
+      "id": "noiper",
+      "name": "Noi Per OdV · sito ufficiale",
+      "url": "https://www.noiper.it/",
+      "checkedAt": "2026-12-09",
+      "description": "Missione, contatti pubblici e modalità di collaborazione verificati sulle pagine dell’associazione."
     }
   ],
   "services": [
@@ -341,6 +348,58 @@
         "informazioni",
         "domande"
       ]
+    },
+    {
+      "id": "noiper",
+      "title": "Noi Per · volontariato e dispensa sociale",
+      "category": "Volontariato",
+      "icon": "heart",
+      "description": "Noi Per OdV sostiene persone e famiglie in difficoltà a Castellana Grotte attraverso la dispensa sociale, il recupero delle eccedenze alimentari e il lavoro dei volontari.",
+      "url": "https://www.noiper.it/",
+      "action": "Scopri Noi Per",
+      "sourceId": "noiper",
+      "checkedAt": "2026-12-09",
+      "tags": [
+        "noiper",
+        "noi per",
+        "volontariato",
+        "volontario",
+        "aiuto",
+        "famiglie",
+        "solidarietà",
+        "dispensa",
+        "cibo",
+        "recupero",
+        "spreco",
+        "collabora"
+      ],
+      "association": {
+        "name": "Noi Per",
+        "kind": "Organizzazione di volontariato",
+        "contactsUrl": "https://www.noiper.it/contatti/",
+        "volunteerUrl": "https://www.noiper.it/collabora-con-noi/",
+        "phone": "328 7259999",
+        "phoneUrl": "tel:3287259999",
+        "email": "noiperaiuto@gmail.com",
+        "address": "Via Pietro Lanzilotta, 19 · 70013 Castellana Grotte (BA)",
+        "initiativesUrl": "https://www.noiper.it/category/iniziative/",
+        "facebookUrl": "https://www.facebook.com/groups/noiper/",
+        "instagramUrl": "https://www.instagram.com/noi.per.odv",
+        "activities": [
+          {
+            "title": "Dispensa sociale",
+            "description": "Raccolta di donazioni alimentari e sostegno alle persone e alle famiglie in difficoltà. Chiedi all’associazione come accedere al servizio."
+          },
+          {
+            "title": "Recupero degli alimenti",
+            "description": "Recupero delle eccedenze per contrastare lo spreco e dare valore al cibo, anche attraverso il progetto Recuperi-amo."
+          },
+          {
+            "title": "Tempo da condividere",
+            "description": "Puoi offrire alcune ore di disponibilità, diventare volontario o sostenere le iniziative. La pagina “Collabora con noi” spiega come contattare l’associazione."
+          }
+        ]
+      }
     }
   ],
   "places": [
