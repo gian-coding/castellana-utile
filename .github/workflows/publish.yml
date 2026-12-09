@@ -60,6 +60,8 @@ jobs:
             git push
           fi
       - name: Prepara solo i file pubblici
+        env:
+          CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
         run: python3 scripts/build_site.py
       - uses: actions/upload-pages-artifact@v3
         with:

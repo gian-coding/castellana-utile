@@ -104,3 +104,11 @@ Non sono state effettuate installazioni su dispositivi fisici, pubblicazioni su 
 - Creata copertina PNG RGB 1200×630 da stemma e illustrazione già presenti, senza nuove immagini di terzi. Generatore Pillow incluso nei sorgenti; nessuna dipendenza aggiunta al sito. Copertina controllata visivamente.
 - Verificati con parser HTML i metadati statici, il percorso pubblico, le dimensioni del PNG e l’identità fra sorgente e copia nella build. Superati validazione dei contenuti, controllo sintassi del service worker e diff; cache v18.
 - Facebook conserva una cache esterna: la comparsa sui post già pubblicati può richiedere una nuova acquisizione nel Debugger di condivisione e non è garantita dalla modifica del sito.
+
+## Cloudflare Web Analytics — 9 dicembre 2026
+
+- Predisposto il beacon module fornito dal gestore nella build pubblica, con il token pubblico configurato nella variabile GitHub Actions CLOUDFLARE_WEB_ANALYTICS_TOKEN. Il controllo Block Secrets ha rifiutato l’identificativo hardcoded: rimosso dai sorgenti e gestito tramite variabile di build, senza disabilitare il controllo. Nessun file di ambiente letto o aggiunto.
+- Aggiornati la finestra “Il progetto, le fonti e la privacy” e README per dichiarare le richieste a Cloudflare e le statistiche aggregate. Preferiti, calendario e risultati dei quiz restano locali; nessun evento personalizzato aggiunto.
+- Lo script esterno è escluso dalla cache offline; versione della cache v19. Editor e anteprima locale non includono il beacon. Il token viene controllato prima della generazione del markup.
+- Browser locale: Home e informativa apribili senza errori. La ricezione e l’elaborazione delle statistiche vanno controllate nel pannello Cloudflare.
+- Superati 22 test JavaScript e 15 Python: aggiunte verifiche della build senza statistiche, inclusione unica con identificativo fittizio e rifiuto di configurazioni non valide prima di scrivere file. Validazione dati e build completate.

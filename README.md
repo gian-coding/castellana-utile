@@ -132,7 +132,7 @@ tests/                           Test delle funzioni e dei feed
 
 ## Privacy e limiti
 
-Nessun analytics, tracker, cookie applicativo, account o font esterno. Le uniche richieste automatiche del browser sono verso l’hosting dell’app; preferiti e raccolta restano nel browser. I fornitori di hosting possono registrare accessi tecnici. I collegamenti esterni aprono servizi con condizioni proprie.
+Non è richiesto un account ai visitatori e non vengono usati cookie applicativi o font esterni. Preferiti, calendario e record dei quiz restano nel browser; il codice dell’app non li invia al servizio di statistiche. La pagina pubblica carica Cloudflare Web Analytics per statistiche aggregate di utilizzo e prestazioni: vengono effettuate richieste automatiche a Cloudflare oltre a quelle verso l’hosting dell’app. Secondo la documentazione del servizio, le misure non usano cookie, localStorage o fingerprinting per identificare i visitatori. I fornitori di hosting possono registrare accessi tecnici. I collegamenti esterni aprono servizi con condizioni proprie.
 
 Il sito è indipendente, non è un canale ufficiale del Comune e non sostituisce i servizi di emergenza. Non contiene notifiche push, invio email, ricezione centralizzata delle proposte o sincronizzazione dei preferiti tra dispositivi. Queste funzioni richiederebbero ulteriori scelte architetturali. I promemoria `.ics` si importano nel proprio calendario; non sono notifiche inviate dal sito.
 
@@ -191,3 +191,11 @@ Il portale InfoAlert comunale mostrava “HTTP Server Test Page” con codice HT
 `index.html` include i metadati Open Graph e Twitter, disponibili nel primo HTML anche senza JavaScript. L’immagine pubblica `assets/anteprima-social-v1.png` è una composizione 1200×630 dello stemma e dell’illustrazione già usati sul sito. Per rigenerarla: `python3 scripts/generate_social_image.py` (Pillow e Georgia/Arial su macOS oppure DejaVu su Linux).
 
 Facebook conserva una propria cache: dopo una modifica usa il [Debugger di condivisione](https://developers.facebook.com/tools/debug/) sul link del sito e richiedi una nuova acquisizione. L’aggiornamento dei post già pubblicati dipende da Facebook e non è garantito dalla sola modifica dei metadati.
+
+## Statistiche gratuite Cloudflare
+
+La build di pubblicazione inserisce una sola volta il beacon fornito dal gestore alla fine del body. L’identificativo pubblico del sito è configurato nella variabile di repository GitHub Actions `CLOUDFLARE_WEB_ANALYTICS_TOKEN`, passata al solo step di build. Il sorgente contiene soltanto un segnaposto: senza la variabile, la build e l’anteprima locale non includono statistiche. Non vengono letti file di ambiente. Il token è un identificativo destinato all’HTML pubblico, non una credenziale API segreta; non richiede servizi a pagamento. `admin.html` non include il beacon.
+
+Le statistiche si consultano nell’account Cloudflare del gestore, sezione Web Analytics; partono dall’attivazione e possono essere incomplete con blocchi del browser, assenza di connessione o filtri del servizio. È l’integrazione standard: non vengono aggiunti eventi personalizzati, termini di ricerca, preferiti o risposte ai quiz. Il sito usa rotte hash (`#farmacie`, `#giochi`): l’integrazione non configura un conteggio distinto di ciascuna sezione e non va presentata come analisi dettagliata delle partite o dei clic.
+
+Lo script esterno non viene incluso nella cache offline del service worker; un suo mancato caricamento non impedisce l’uso dell’app. I dati e la versione dello script remoto sono gestiti da Cloudflare. Riferimenti: [Web Analytics](https://www.cloudflare.com/web-analytics/) e [privacy Cloudflare](https://www.cloudflare.com/privacypolicy/).
