@@ -185,3 +185,9 @@ Gli orari PagineGialle possono includere reperibilità o turno e non provano che
 ## Collegamento allerte corretto — 2 dicembre 2026
 
 Il portale InfoAlert comunale mostrava “HTTP Server Test Page” con codice HTTP 403, pur essendo ancora collegato dalla Home del Comune. È stato sostituito nella Home, nei servizi e nelle fonti con il bollettino nazionale del Dipartimento della Protezione Civile, verificato nel browser: `https://mappe.protezionecivile.gov.it/it/mappe-rischi/bollettino-di-criticita/`. La scheda Home usa ora il medesimo URL salvato nella scheda del servizio. È presente anche il collegamento agli avvisi del Comune per le comunicazioni locali. Non viene dedotto o memorizzato un livello di allerta attuale: il lettore deve consultare data di validità e zone della Puglia alla fonte.
+
+## Anteprima dei link condivisi
+
+`index.html` include i metadati Open Graph e Twitter, disponibili nel primo HTML anche senza JavaScript. L’immagine pubblica `assets/anteprima-social-v1.png` è una composizione 1200×630 dello stemma e dell’illustrazione già usati sul sito. Per rigenerarla: `python3 scripts/generate_social_image.py` (Pillow e Georgia/Arial su macOS oppure DejaVu su Linux).
+
+Facebook conserva una propria cache: dopo una modifica usa il [Debugger di condivisione](https://developers.facebook.com/tools/debug/) sul link del sito e richiedi una nuova acquisizione. L’aggiornamento dei post già pubblicati dipende da Facebook e non è garantito dalla sola modifica dei metadati.

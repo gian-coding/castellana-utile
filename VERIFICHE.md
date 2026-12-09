@@ -97,3 +97,10 @@ Non sono state effettuate installazioni su dispositivi fisici, pubblicazioni su 
 - Layout verificato al viewport ordinario e a 390 e 320 px, senza scorrimento orizzontale; menu mobile con sei voci. Nessun errore nella console.
 - Superati 22 test JavaScript e 12 Python, validazione archivio, controllo sintassi e build statica. Cache offline aggiornata a v17.
 - Sorgenti e build preparati per la pubblicazione tramite GitHub Actions.
+
+## Anteprima Facebook — 9 dicembre 2026
+
+- Individuata l’assenza di metadati Open Graph nell’HTML iniziale. Aggiunti titolo, descrizione, URL canonico e immagine HTTPS assoluta con formato, dimensioni e testo alternativo; inclusa la card Twitter.
+- Creata copertina PNG RGB 1200×630 da stemma e illustrazione già presenti, senza nuove immagini di terzi. Generatore Pillow incluso nei sorgenti; nessuna dipendenza aggiunta al sito. Copertina controllata visivamente.
+- Verificati con parser HTML i metadati statici, il percorso pubblico, le dimensioni del PNG e l’identità fra sorgente e copia nella build. Superati validazione dei contenuti, controllo sintassi del service worker e diff; cache v18.
+- Facebook conserva una cache esterna: la comparsa sui post già pubblicati può richiedere una nuova acquisizione nel Debugger di condivisione e non è garantita dalla modifica del sito.
