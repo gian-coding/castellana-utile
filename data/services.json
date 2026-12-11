@@ -827,7 +827,7 @@
       "note": "Ricerche giornaliere con filtro Turno diurno; solo le sei schede note di Castellana Grotte. Gli orari possono comprendere servizio di turno. Assenza dai risultati non equivale a chiusura. Nessuna ricorrenza oltre le date consultate."
     },
     "pagineGialleUpdate": {
-      "lastAttempt": "2026-12-11",
+      "lastAttempt": "2026-12-12",
       "status": "error",
       "lastSuccess": "2026-12-09",
       "message": "HTTP Error 403: Forbidden"
