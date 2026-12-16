@@ -447,13 +447,24 @@
   "businesses": [],
   "news": [
     {
+      "id": "rss-7ba215c16038f536a5",
+      "title": "Convocazione Consiglio Comunale 21 - 22 dicembre 2026",
+      "description": "Convocata dal presidente del Consiglio Comunale Maurizio Tommaso Pace una nuova seduta della massima assise comunale di Castellana Grotte in prima co...",
+      "url": "https://www.comune.castellanagrotte.ba.it/it/news/convocazione-consiglio-comunale-21-22-dicembre-2026",
+      "date": "2026-12-15",
+      "sourceId": "comune",
+      "checkedAt": "2026-12-16",
+      "category": "Dal Comune",
+      "tags": []
+    },
+    {
       "id": "rss-bcb09f9e739db706ac",
       "title": "Piazze d'Inverno 2026/2027, il programma delle iniziative natalizie",
       "description": "Al via il programma del calendario di appuntamenti Piazze d'Inverno 2026/2027, organizzato e promosso da Comune di Castellana Grotte e Grotte di Caste...",
       "url": "https://www.comune.castellanagrotte.ba.it/it/news/piazze-d-inverno-2026-2027-il-programma-delle-iniziative-natalizie",
       "date": "2026-12-03",
       "sourceId": "comune",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "category": "Dal Comune",
       "tags": []
     },
@@ -464,7 +475,7 @@
       "url": "https://www.comune.castellanagrotte.ba.it/it/news/eventi-calamitosi-siccita-2022-elenco-provvisorio-aziende-ammesse-ai-benefici",
       "date": "2026-12-01",
       "sourceId": "comune",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "category": "Dal Comune",
       "tags": []
     },
@@ -475,7 +486,7 @@
       "url": "https://www.comune.castellanagrotte.ba.it/it/news/convocazione-consiglio-comunale-28-30-novembre-2026",
       "date": "2026-11-20",
       "sourceId": "comune",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "category": "Dal Comune",
       "tags": []
     },
@@ -486,18 +497,7 @@
       "url": "https://www.comune.castellanagrotte.ba.it/it/news/piano-per-gli-insediamenti-produttivi-p-i-p-in-castellana-grotte-ba-zona-a-incontro-pubblico",
       "date": "2026-11-20",
       "sourceId": "comune",
-      "checkedAt": "2026-12-15",
-      "category": "Dal Comune",
-      "tags": []
-    },
-    {
-      "id": "rss-913f0dfd1a9a66836b",
-      "title": "Bando di concorso per l'assegnazione in locazione semplice degli alloggi di Edilizia Residenziale Pubblica: sorteggio pubblico per parità di punteggio",
-      "description": "In merito al bando di concorso per l'assegnazione in locazione semplice degli Alloggi E.R.P. - Edilizia Residenziale Pubblica - di risulta ovvero che ...",
-      "url": "https://www.comune.castellanagrotte.ba.it/it/news/bando-di-concorso-per-l-assegnazione-in-locazione-semplice-degli-alloggi-di-edilizia-residenziale-pubblica-sorteggio-pubblico-per-parita-di-punteggio",
-      "date": "2026-11-18",
-      "sourceId": "comune",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "category": "Dal Comune",
       "tags": []
     }
@@ -505,16 +505,16 @@
   "updates": {
     "news": {
       "status": "ok",
-      "lastSuccess": "2026-12-15",
+      "lastSuccess": "2026-12-16",
       "message": "5 avvisi recuperati dal feed ufficiale.",
-      "lastAttempt": "2026-12-15T02:04:48+00:00",
+      "lastAttempt": "2026-12-16T02:27:38+00:00",
       "feedUrl": "https://www.comune.castellanagrotte.ba.it/it/news/feed"
     },
     "events": {
       "status": "empty",
-      "lastSuccess": "2026-12-15",
+      "lastSuccess": "2026-12-16",
       "message": "0 collegamenti evento da verificare. Le date evento non sono dedotte da quelle di pubblicazione.",
-      "lastAttempt": "2026-12-15T02:04:48+00:00",
+      "lastAttempt": "2026-12-16T02:27:38+00:00",
       "feedUrl": "https://www.comune.castellanagrotte.ba.it/it/eventi/feed"
     },
     "pharmacies": {
