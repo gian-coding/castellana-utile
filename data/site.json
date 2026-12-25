@@ -507,14 +507,14 @@
       "status": "ok",
       "lastSuccess": "2026-12-25",
       "message": "5 avvisi recuperati dal feed ufficiale.",
-      "lastAttempt": "2026-12-24T23:02:44+00:00",
+      "lastAttempt": "2026-12-25T13:59:25+00:00",
       "feedUrl": "https://www.comune.castellanagrotte.ba.it/it/news/feed"
     },
     "events": {
       "status": "empty",
       "lastSuccess": "2026-12-25",
       "message": "0 collegamenti evento da verificare. Le date evento non sono dedotte da quelle di pubblicazione.",
-      "lastAttempt": "2026-12-24T23:02:44+00:00",
+      "lastAttempt": "2026-12-25T13:59:25+00:00",
       "feedUrl": "https://www.comune.castellanagrotte.ba.it/it/eventi/feed"
     },
     "pharmacies": {
